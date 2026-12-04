@@ -1,6 +1,6 @@
 ; Created by: Bryan J. Howell and Gemini
 ; Last Updated: 10/13/26
-Title: Marine Observations (2026-12-04 13:12:44 UTC)
+Title: Marine Observations (2026-12-04 13:15:15 UTC)
 Refresh: 5
 IconFile: 1, 30, 30, 15, 29, "http://grlevelx.redteamwx.com/10m_wind_barbs.png"
 IconFile: 2, 15, 15, 8, 8, "https://cdn.jsdelivr.net/gh/ktrue/metar-placefile@master/cloudcover_new.png"
@@ -25,7 +25,7 @@ Object: 47.58500,-86.58500
   Text: 16, -12, 1, "3.9ft/5s"
 End:
 
-TimeRange: 2026-12-04T12:05:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:05:00Z 2026-12-04T16:15:15Z
 Object: 47.58500,-86.58500
   Color: 255 255 255
   Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:10 UTC | Station: 45213 | Type: NDBC | Temp: MF | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: Mmb | Pres Tend: N/A | Waves: 3.9ft @ 5s"
@@ -49,7 +49,7 @@ Object: 45.35100,-82.84000
   Text: 16, -12, 1, "4.6ft/4s"
 End:
 
-TimeRange: 2026-12-04T11:45:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T11:45:00Z 2026-12-04T16:15:15Z
 Object: 45.35100,-82.84000
   Color: 255 255 255
   Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:50 UTC | Station: 45212 | Type: NDBC | Temp: MF | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: Mmb | Pres Tend: N/A | Waves: 4.9ft @ 5s"
@@ -81,7 +81,7 @@ Object: 42.67400,-87.02600
   Text: 16, -12, 1, "5.9ft/12s"
 End:
 
-TimeRange: 2026-12-04T12:20:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:20:00Z 2026-12-04T16:15:15Z
 Object: 42.67400,-87.02600
   Color: 255 255 255
   Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:25 UTC | Station: 45214 | Type: NDBC | Temp: MF | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: Mmb | Pres Tend: N/A | Waves: 2.6ft @ 3s"
@@ -134,7 +134,7 @@ Object: 44.02194,-82.79306
   Text: -16, -12, 1, "42"
 End:
 
-TimeRange: 2026-12-04T12:50:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:50:00Z 2026-12-04T16:15:15Z
 Object: 44.02194,-82.79306
   Color: 255 255 255
   Icon: 0,0,120,1,3,1.0, ""
@@ -428,7 +428,7 @@ Object: 45.21056,-85.55028
   Text: 0, -20, 1, "G19"
 End:
 
-TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:15:15Z
 Object: 45.21056,-85.55028
   Color: 255 255 255
   Icon: 0,0,117,1,5,1.0, ""
@@ -680,7 +680,7 @@ Object: 46.08694,-85.44306
   Text: 0, -20, 1, "G28"
 End:
 
-TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:15:15Z
 Object: 46.08694,-85.44306
   Color: 255 255 255
   Icon: 0,0,112,1,7,1.0, ""
@@ -934,7 +934,7 @@ Object: 44.05472,-86.51389
   Text: 0, -20, 1, "G22"
 End:
 
-TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:15:15Z
 Object: 44.05472,-86.51389
   Color: 255 255 255
   Icon: 0,0,121,1,5,1.0, ""
@@ -1186,7 +1186,7 @@ Object: 42.35111,-87.80833
   Text: 16, 12, 1, "139"
 End:
 
-TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:15:15Z
 Object: 42.35111,-87.80833
   Color: 255 255 255
   Icon: 0,0,117,1,3,1.0, ""
@@ -1440,7 +1440,7 @@ Object: 46.79222,-91.38611
   Text: 16, 12, 1, "139"
 End:
 
-TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:15:15Z
 Object: 46.79222,-91.38611
   Color: 255 255 255
   Icon: 0,0,46,1,3,1.0, ""
@@ -1686,7 +1686,7 @@ Object: 47.26861,-91.25167
   Text: 0, -20, 1, "G21"
 End:
 
-TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:15:15Z
 Object: 47.26861,-91.25167
   Color: 255 255 255
   Icon: 0,0,65,1,5,1.0, ""
@@ -1944,7 +1944,7 @@ Object: 46.56250,-90.44000
   Text: 16, 12, 1, "146"
 End:
 
-TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:15:15Z
 Object: 46.56250,-90.44000
   Color: 255 255 255
   Icon: 0,0,70,1,2,1.0, ""
@@ -2022,7 +2022,7 @@ Object: 45.29100,-86.97700
   Text: 16, 12, 1, "173"
 End:
 
-TimeRange: 2026-12-04T11:55:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T11:55:00Z 2026-12-04T16:15:15Z
 Object: 45.29100,-86.97700
   Color: 255 255 255
   Icon: 0,0,76,1,6,1.0, ""
@@ -2293,7 +2293,7 @@ Object: 45.96989,-85.87150
   Color: 255 255 255
   Icon: 0,0,106,1,7,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: PNLM4 | Type: GLOS | Temp: 41F | Dewpt: MF | RH: M | Wind: 106@25G30KT | Peak Gust 1hr: 32KT @ 10:48Z | Vis: N/A | SLP: 1019.0mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: PNLM4 | Type: GLOS | Temp: 41F | Dewpt: MF | RH: M | Wind: 106@25G30KT | Peak Gust 1hr: 32KT @ 10:48Z | Vis: N/A | SLP: 1019.0mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 200 0
   Text: -16, 12, 1, "41"
   Color: 255 255 255
@@ -2307,7 +2307,7 @@ Object: 45.96989,-85.87150
   Color: 255 255 255
   Icon: 0,0,113,1,7,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:18 UTC | Station: PNLM4 | Type: GLOS | Temp: 42F | Dewpt: MF | RH: M | Wind: 113@30KT | Peak Gust 1hr: 32KT @ 10:48Z | Vis: N/A | SLP: 1018.6mb | Pres Tend: -2.4mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:18 UTC | Station: PNLM4 | Type: GLOS | Temp: 42F | Dewpt: MF | RH: M | Wind: 113@30KT | Peak Gust 1hr: 32KT @ 10:48Z | Vis: N/A | SLP: 1018.6mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
   Color: 255 200 0
   Text: -16, 12, 1, "42"
   Color: 255 255 255
@@ -2319,7 +2319,7 @@ Object: 45.96989,-85.87150
   Color: 255 255 255
   Icon: 0,0,107,1,7,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:24 UTC | Station: PNLM4 | Type: GLOS | Temp: 42F | Dewpt: MF | RH: M | Wind: 107@27G31KT | Peak Gust 1hr: 32KT @ 10:48Z | Vis: N/A | SLP: 1019.0mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:24 UTC | Station: PNLM4 | Type: GLOS | Temp: 42F | Dewpt: MF | RH: M | Wind: 107@27G31KT | Peak Gust 1hr: 32KT @ 10:48Z | Vis: N/A | SLP: 1019.0mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
   Color: 255 200 0
   Text: -16, 12, 1, "42"
   Color: 255 255 255
@@ -2333,7 +2333,7 @@ Object: 45.96989,-85.87150
   Color: 255 255 255
   Icon: 0,0,103,1,7,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:30 UTC | Station: PNLM4 | Type: GLOS | Temp: 42F | Dewpt: MF | RH: M | Wind: 103@24G29KT | Peak Gust 1hr: 32KT @ 10:48Z | Vis: N/A | SLP: 1019.0mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:30 UTC | Station: PNLM4 | Type: GLOS | Temp: 42F | Dewpt: MF | RH: M | Wind: 103@24G29KT | Peak Gust 1hr: 32KT @ 10:48Z | Vis: N/A | SLP: 1019.0mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "42"
   Color: 255 255 255
@@ -2347,7 +2347,7 @@ Object: 45.96989,-85.87150
   Color: 255 255 255
   Icon: 0,0,104,1,7,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:36 UTC | Station: PNLM4 | Type: GLOS | Temp: 42F | Dewpt: MF | RH: M | Wind: 104@23G29KT | Peak Gust 1hr: 32KT @ 10:48Z | Vis: N/A | SLP: 1019.0mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:36 UTC | Station: PNLM4 | Type: GLOS | Temp: 42F | Dewpt: MF | RH: M | Wind: 104@23G29KT | Peak Gust 1hr: 32KT @ 10:48Z | Vis: N/A | SLP: 1019.0mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "42"
   Color: 255 255 255
@@ -2361,7 +2361,7 @@ Object: 45.96989,-85.87150
   Color: 255 255 255
   Icon: 0,0,108,1,7,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:42 UTC | Station: PNLM4 | Type: GLOS | Temp: 42F | Dewpt: MF | RH: M | Wind: 108@25G30KT | Peak Gust 1hr: 32KT @ 10:48Z | Vis: N/A | SLP: 1019.0mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:42 UTC | Station: PNLM4 | Type: GLOS | Temp: 42F | Dewpt: MF | RH: M | Wind: 108@25G30KT | Peak Gust 1hr: 32KT @ 10:48Z | Vis: N/A | SLP: 1019.0mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
   Color: 255 200 0
   Text: -16, 12, 1, "42"
   Color: 255 255 255
@@ -2375,7 +2375,7 @@ Object: 45.96989,-85.87150
   Color: 255 255 255
   Icon: 0,0,111,1,7,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:48 UTC | Station: PNLM4 | Type: GLOS | Temp: 42F | Dewpt: MF | RH: M | Wind: 111@24G30KT | Peak Gust 1hr: 32KT @ 10:48Z | Vis: N/A | SLP: 1019.0mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:48 UTC | Station: PNLM4 | Type: GLOS | Temp: 42F | Dewpt: MF | RH: M | Wind: 111@24G30KT | Peak Gust 1hr: 32KT @ 10:48Z | Vis: N/A | SLP: 1019.0mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
   Color: 255 200 0
   Text: -16, 12, 1, "42"
   Color: 255 255 255
@@ -2389,7 +2389,7 @@ Object: 45.96989,-85.87150
   Color: 255 255 255
   Icon: 0,0,115,1,7,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:54 UTC | Station: PNLM4 | Type: GLOS | Temp: 42F | Dewpt: MF | RH: M | Wind: 115@23G28KT | Peak Gust 1hr: 32KT @ 11:06Z | Vis: N/A | SLP: 1019.3mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:54 UTC | Station: PNLM4 | Type: GLOS | Temp: 42F | Dewpt: MF | RH: M | Wind: 115@23G28KT | Peak Gust 1hr: 32KT @ 11:06Z | Vis: N/A | SLP: 1019.3mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "42"
   Color: 255 255 255
@@ -2403,7 +2403,7 @@ Object: 45.96989,-85.87150
   Color: 255 255 255
   Icon: 0,0,111,1,7,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:00 UTC | Station: PNLM4 | Type: GLOS | Temp: 42F | Dewpt: MF | RH: M | Wind: 111@27KT | Peak Gust 1hr: 32KT @ 11:06Z | Vis: N/A | SLP: 1019.0mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:00 UTC | Station: PNLM4 | Type: GLOS | Temp: 42F | Dewpt: MF | RH: M | Wind: 111@27KT | Peak Gust 1hr: 32KT @ 11:06Z | Vis: N/A | SLP: 1019.0mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
   Color: 255 200 0
   Text: -16, 12, 1, "42"
   Color: 255 255 255
@@ -2415,7 +2415,7 @@ Object: 45.96989,-85.87150
   Color: 255 255 255
   Icon: 0,0,113,1,7,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:06 UTC | Station: PNLM4 | Type: GLOS | Temp: 42F | Dewpt: MF | RH: M | Wind: 113@26G32KT | Peak Gust 1hr: 32KT @ 11:06Z | Vis: N/A | SLP: 1019.0mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:06 UTC | Station: PNLM4 | Type: GLOS | Temp: 42F | Dewpt: MF | RH: M | Wind: 113@26G32KT | Peak Gust 1hr: 32KT @ 11:06Z | Vis: N/A | SLP: 1019.0mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
   Color: 255 200 0
   Text: -16, 12, 1, "42"
   Color: 255 255 255
@@ -2429,7 +2429,7 @@ Object: 45.96989,-85.87150
   Color: 255 255 255
   Icon: 0,0,115,1,7,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:12 UTC | Station: PNLM4 | Type: GLOS | Temp: 42F | Dewpt: MF | RH: M | Wind: 115@27G32KT | Peak Gust 1hr: 32KT @ 11:18Z | Vis: N/A | SLP: 1019.0mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:12 UTC | Station: PNLM4 | Type: GLOS | Temp: 42F | Dewpt: MF | RH: M | Wind: 115@27G32KT | Peak Gust 1hr: 32KT @ 11:18Z | Vis: N/A | SLP: 1019.0mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
   Color: 255 200 0
   Text: -16, 12, 1, "42"
   Color: 255 255 255
@@ -2520,7 +2520,7 @@ Object: 45.96989,-85.87150
   Text: 16, 12, 1, "183"
 End:
 
-TimeRange: 2026-12-04T12:55:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:55:00Z 2026-12-04T16:15:15Z
 Object: 45.96989,-85.87150
   Color: 255 255 255
   Icon: 0,0,115,1,7,1.0, ""
@@ -2572,7 +2572,7 @@ Object: 46.76130,-84.96490
   Text: 0, -20, 1, "G26"
 End:
 
-TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:15:15Z
 Object: 46.76130,-84.96490
   Color: 255 255 255
   Icon: 0,0,134,1,5,1.0, ""
@@ -2786,7 +2786,7 @@ Object: 45.61889,-86.65944
   Text: 0, -20, 1, "G21"
 End:
 
-TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:15:15Z
 Object: 45.61889,-86.65944
   Color: 255 255 255
   Icon: 0,0,95,1,5,1.0, ""
@@ -3058,7 +3058,7 @@ Object: 42.09889,-86.49417
   Text: 16, 12, 1, "142"
 End:
 
-TimeRange: 2026-12-04T12:55:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:55:00Z 2026-12-04T16:15:15Z
 Object: 42.09889,-86.49417
   Color: 255 255 255
   Icon: 0,0,85,1,3,1.0, ""
@@ -3350,7 +3350,7 @@ Object: 44.25056,-86.34167
   Text: 0, -20, 1, "G17"
 End:
 
-TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:15:15Z
 Object: 44.25056,-86.34167
   Color: 255 255 255
   Icon: 0,0,103,1,4,1.0, ""
@@ -3620,7 +3620,7 @@ Object: 46.82722,-87.72472
   Text: 0, -20, 1, "G10"
 End:
 
-TimeRange: 2026-12-04T12:45:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:45:00Z 2026-12-04T16:15:15Z
 Object: 46.82722,-87.72472
   Color: 255 255 255
   Icon: 0,0,150,1,3,1.0, ""
@@ -3914,7 +3914,7 @@ Object: 42.47139,-82.87667
   Text: 0, -20, 1, "G15"
 End:
 
-TimeRange: 2026-12-04T12:55:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:55:00Z 2026-12-04T16:15:15Z
 Object: 42.47139,-82.87667
   Color: 255 255 255
   Icon: 0,0,107,1,4,1.0, ""
@@ -4208,7 +4208,7 @@ Object: 47.17889,-88.24167
   Text: 0, -20, 1, "G20"
 End:
 
-TimeRange: 2026-12-04T12:55:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:55:00Z 2026-12-04T16:15:15Z
 Object: 47.17889,-88.24167
   Color: 255 255 255
   Icon: 0,0,115,1,5,1.0, ""
@@ -4348,12 +4348,60 @@ Object: 43.80583,-83.71889
   Text: 16, 12, 1, "494"
 End:
 
-TimeRange: 2026-12-04T11:55:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T11:55:00Z 2026-12-04T12:10:00Z
 Object: 43.80583,-83.71889
   Color: 255 255 255
   Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:00 UTC | Station: SBLM4 | Type: GLOS | Temp: MF | Dewpt: MF | RH: M | Wind: 000@0KT | Peak Gust 1hr: 0KT @ 11:00Z | Vis: N/A | SLP: 1049.0mb | Pres Tend: -0.7mb/3hr | Waves: N/A"
   Color: 255 255 255
   Text: 16, 12, 1, "490"
+End:
+
+TimeRange: 2026-12-04T12:05:00Z 2026-12-04T12:20:00Z
+Object: 43.80583,-83.71889
+  Color: 255 255 255
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:10 UTC | Station: SBLM4 | Type: GLOS | Temp: MF | Dewpt: MF | RH: M | Wind: 000@0KT | Peak Gust 1hr: 0KT @ 11:10Z | Vis: N/A | SLP: 1049.0mb | Pres Tend: -0.7mb/3hr | Waves: N/A"
+  Color: 255 255 255
+  Text: 16, 12, 1, "490"
+End:
+
+TimeRange: 2026-12-04T12:15:00Z 2026-12-04T12:30:00Z
+Object: 43.80583,-83.71889
+  Color: 255 255 255
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:20 UTC | Station: SBLM4 | Type: GLOS | Temp: MF | Dewpt: MF | RH: M | Wind: 000@0KT | Peak Gust 1hr: 0KT @ 11:20Z | Vis: N/A | SLP: 1048.7mb | Pres Tend: -1.0mb/3hr | Waves: N/A"
+  Color: 255 255 255
+  Text: 16, 12, 1, "487"
+End:
+
+TimeRange: 2026-12-04T12:25:00Z 2026-12-04T12:40:00Z
+Object: 43.80583,-83.71889
+  Color: 255 255 255
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:30 UTC | Station: SBLM4 | Type: GLOS | Temp: MF | Dewpt: MF | RH: M | Wind: 000@0KT | Peak Gust 1hr: 0KT @ 11:30Z | Vis: N/A | SLP: 1048.4mb | Pres Tend: -1.0mb/3hr | Waves: N/A"
+  Color: 255 255 255
+  Text: 16, 12, 1, "484"
+End:
+
+TimeRange: 2026-12-04T12:35:00Z 2026-12-04T12:50:00Z
+Object: 43.80583,-83.71889
+  Color: 255 255 255
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:40 UTC | Station: SBLM4 | Type: GLOS | Temp: MF | Dewpt: MF | RH: M | Wind: 001@0KT | Peak Gust 1hr: 0KT @ 12:40Z | Vis: N/A | SLP: 1048.4mb | Pres Tend: -1.0mb/3hr | Waves: N/A"
+  Color: 255 255 255
+  Text: 16, 12, 1, "484"
+End:
+
+TimeRange: 2026-12-04T12:45:00Z 2026-12-04T13:00:00Z
+Object: 43.80583,-83.71889
+  Color: 255 255 255
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:50 UTC | Station: SBLM4 | Type: GLOS | Temp: MF | Dewpt: MF | RH: M | Wind: 001@0KT | Peak Gust 1hr: 0KT @ 12:40Z | Vis: N/A | SLP: 1048.0mb | Pres Tend: -1.3mb/3hr | Waves: N/A"
+  Color: 255 255 255
+  Text: 16, 12, 1, "480"
+End:
+
+TimeRange: 2026-12-04T12:55:00Z 2026-12-04T16:15:15Z
+Object: 43.80583,-83.71889
+  Color: 255 255 255
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 13:00 UTC | Station: SBLM4 | Type: GLOS | Temp: MF | Dewpt: MF | RH: M | Wind: 000@0KT | Peak Gust 1hr: 0KT @ 12:40Z | Vis: N/A | SLP: 1048.0mb | Pres Tend: -1.3mb/3hr | Waves: N/A"
+  Color: 255 255 255
+  Text: 16, 12, 1, "480"
 End:
 
 TimeRange: 2026-12-04T09:15:00Z 2026-12-04T09:30:00Z
@@ -4622,7 +4670,7 @@ Object: 46.68389,-85.97556
   Text: 0, -20, 1, "G21"
 End:
 
-TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:15:15Z
 Object: 46.68389,-85.97556
   Color: 255 255 255
   Icon: 0,0,130,1,5,1.0, ""
@@ -4874,7 +4922,7 @@ Object: 46.87000,-89.33000
   Text: 16, 12, 1, "152"
 End:
 
-TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:15:15Z
 Object: 46.87000,-89.33000
   Color: 255 255 255
   Icon: 0,0,140,1,2,1.0, ""
@@ -4884,18 +4932,6 @@ Object: 46.87000,-89.33000
   Text: -16, 12, 1, "35"
   Color: 255 255 255
   Text: 16, 12, 1, "152"
-End:
-
-TimeRange: 2026-12-04T09:10:00Z 2026-12-04T09:30:00Z
-Object: 41.85600,-87.60900
-  Color: 255 255 255
-  Icon: 0,0,170,1,2,1.0, ""
-  Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:15 UTC | Station: CNII2 | Type: GLOS | Temp: 47F | Dewpt: 44F | RH: M | Wind: 170@2KT | Peak Gust 1hr: 4KT @ 09:15Z | Vis: N/A | SLP: Mmb | Pres Tend: N/A | Waves: N/A"
-  Color: 255 100 100
-  Text: -16, 12, 1, "47"
-  Color: 100 255 100
-  Text: -16, -12, 1, "44"
 End:
 
 TimeRange: 2026-12-04T09:25:00Z 2026-12-04T09:45:00Z
@@ -5030,7 +5066,7 @@ Object: 41.85600,-87.60900
   Text: -16, -12, 1, "45"
 End:
 
-TimeRange: 2026-12-04T12:10:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:10:00Z 2026-12-04T16:15:15Z
 Object: 41.85600,-87.60900
   Color: 255 255 255
   Icon: 0,0,100,1,2,1.0, ""
@@ -5040,22 +5076,6 @@ Object: 41.85600,-87.60900
   Text: -16, 12, 1, "47"
   Color: 100 255 100
   Text: -16, -12, 1, "45"
-End:
-
-TimeRange: 2026-12-04T09:10:00Z 2026-12-04T09:20:00Z
-Object: 45.65800,-84.46400
-  Color: 255 255 255
-  Icon: 0,0,110,1,4,1.0, ""
-  Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:15 UTC | Station: CYGM4 | Type: GLOS | Temp: 39F | Dewpt: 36F | RH: M | Wind: 110@6G15KT | Peak Gust 1hr: 15KT @ 09:15Z | Vis: N/A | SLP: 1023.0mb | Pres Tend: N/A | Waves: N/A"
-  Color: 255 100 100
-  Text: -16, 12, 1, "39"
-  Color: 255 255 255
-  Text: 16, 12, 1, "230"
-  Color: 100 255 100
-  Text: -16, -12, 1, "36"
-  Color: 255 255 0
-  Text: 0, -20, 1, "G15"
 End:
 
 TimeRange: 2026-12-04T09:15:00Z 2026-12-04T09:25:00Z
@@ -5674,7 +5694,7 @@ Object: 45.65800,-84.46400
   Text: 0, -20, 1, "G21"
 End:
 
-TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:15:15Z
 Object: 45.65800,-84.46400
   Color: 255 255 255
   Icon: 0,0,100,1,6,1.0, ""
@@ -5941,7 +5961,7 @@ Object: 43.60000,-77.90000
   Text: 0, 22, 1, "ALGOSOLIS"
 End:
 
-TimeRange: 2026-12-04T10:55:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T10:55:00Z 2026-12-04T16:15:15Z
 Object: 42.20000,-83.10000
   Color: 255 255 255
   Icon: 0,0,80,1,2,1.0, ""
@@ -5963,7 +5983,7 @@ Object: 43.20000,-79.80000
   Text: 16, 12, 1, "250"
 End:
 
-TimeRange: 2026-12-04T10:55:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T10:55:00Z 2026-12-04T16:15:15Z
 Object: 47.20000,-90.40000
   Color: 255 255 255
   Icon: 0,0,70,1,5,1.0, ""
@@ -5979,7 +5999,7 @@ Object: 47.20000,-90.40000
   Text: 16, -12, 1, "3.3ft"
 End:
 
-TimeRange: 2026-12-04T10:55:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T10:55:00Z 2026-12-04T16:15:15Z
 Object: 47.40000,-89.20000
   Color: 255 255 255
   Icon: 0,0,90,1,5,1.0, ""
@@ -5993,7 +6013,7 @@ Object: 47.40000,-89.20000
   Text: 16, 12, 1, "159"
 End:
 
-TimeRange: 2026-12-04T11:00:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T11:00:00Z 2026-12-04T16:15:15Z
 Object: 42.90000,-82.40000
   Color: 255 255 255
   Icon: 0,0,140,1,3,1.0, ""
@@ -6019,7 +6039,7 @@ Object: 43.20000,-79.80000
   Text: 16, 12, 1, "250"
 End:
 
-TimeRange: 2026-12-04T11:17:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T11:17:00Z 2026-12-04T16:15:15Z
 Object: 44.00000,-82.60000
   Color: 255 255 255
   Icon: 0,0,110,1,4,1.0, ""
@@ -6039,7 +6059,7 @@ Object: 43.10000,-79.20000
   Text: 0, 22, 1, "ALGOMA COMPASS (AWS)"
 End:
 
-TimeRange: 2026-12-04T11:18:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T11:18:00Z 2026-12-04T16:15:15Z
 Object: 43.70000,-81.70000
   Color: 255 255 255
   Icon: 0,0,80,1,3,1.0, ""
@@ -6049,7 +6069,7 @@ Object: 43.70000,-81.70000
   Text: 0, 22, 1, "ALGOMA BUFFALO (AWS)"
 End:
 
-TimeRange: 2026-12-04T11:18:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T11:18:00Z 2026-12-04T16:15:15Z
 Object: 42.00000,-83.10000
   Color: 255 255 255
   Icon: 0,0,140,1,4,1.0, ""
@@ -6079,7 +6099,7 @@ Object: 44.90000,-75.00000
   Text: 0, 22, 1, "ALGOMA NIAGARA (AWS)"
 End:
 
-TimeRange: 2026-12-04T11:19:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T11:19:00Z 2026-12-04T16:15:15Z
 Object: 43.00000,-82.40000
   Color: 255 255 255
   Icon: 0,0,120,1,3,1.0, ""
@@ -6089,7 +6109,7 @@ Object: 43.00000,-82.40000
   Text: 0, 22, 1, "ALGOMA EQUINOX (AWS)"
 End:
 
-TimeRange: 2026-12-04T11:19:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T11:19:00Z 2026-12-04T16:15:15Z
 Object: 42.90000,-82.40000
   Color: 255 255 255
   Icon: 0,0,140,1,3,1.0, ""
@@ -6119,7 +6139,7 @@ Object: 44.30000,-76.00000
   Text: 0, 22, 1, "ALGOMA GUARDIAN (AWS)"
 End:
 
-TimeRange: 2026-12-04T11:19:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T11:19:00Z 2026-12-04T16:15:15Z
 Object: 42.20000,-83.10000
   Color: 255 255 255
   Icon: 0,0,70,1,2,1.0, ""
@@ -6149,7 +6169,7 @@ Object: 43.60000,-77.70000
   Text: 0, 22, 1, "ALGOSOLIS"
 End:
 
-TimeRange: 2026-12-04T11:32:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T11:32:00Z 2026-12-04T16:15:15Z
 Object: 43.60000,-77.70000
   Color: 255 255 255
   Icon: 0,0,250,1,4,1.0, ""
@@ -6159,7 +6179,7 @@ Object: 43.60000,-77.70000
   Text: 0, 22, 1, "ALGOSOLIS"
 End:
 
-TimeRange: 2026-12-04T11:48:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T11:48:00Z 2026-12-04T16:15:15Z
 Object: 43.10000,-79.20000
   Color: 255 255 255
   Icon: 0,0,140,1,2,1.0, ""
@@ -6169,7 +6189,7 @@ Object: 43.10000,-79.20000
   Text: 0, 22, 1, "ALGOMA COMPASS (AWS)"
 End:
 
-TimeRange: 2026-12-04T11:48:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T11:48:00Z 2026-12-04T16:15:15Z
 Object: 44.20000,-76.80000
   Color: 255 255 255
   Icon: 0,0,40,1,2,1.0, ""
@@ -6179,7 +6199,7 @@ Object: 44.20000,-76.80000
   Text: 0, 22, 1, "JOHN D. LEITCH (AWS)"
 End:
 
-TimeRange: 2026-12-04T11:48:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T11:48:00Z 2026-12-04T16:15:15Z
 Object: 44.90000,-75.00000
   Color: 255 255 255
   Icon: 0,0,10,1,3,1.0, ""
@@ -6189,7 +6209,7 @@ Object: 44.90000,-75.00000
   Text: 0, 22, 1, "ALGOMA NIAGARA (AWS)"
 End:
 
-TimeRange: 2026-12-04T11:49:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T11:49:00Z 2026-12-04T16:15:15Z
 Object: 43.70000,-77.30000
   Color: 255 255 255
   Icon: 0,0,60,1,5,1.0, ""
@@ -6199,7 +6219,7 @@ Object: 43.70000,-77.30000
   Text: 0, 22, 1, "ALGOMA MARINER (AWS)"
 End:
 
-TimeRange: 2026-12-04T11:49:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T11:49:00Z 2026-12-04T16:15:15Z
 Object: 44.30000,-75.90000
   Color: 255 255 255
   Icon: 0,0,60,1,3,1.0, ""
@@ -6209,7 +6229,7 @@ Object: 44.30000,-75.90000
   Text: 0, 22, 1, "ALGOMA GUARDIAN (AWS)"
 End:
 
-TimeRange: 2026-12-04T11:49:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T11:49:00Z 2026-12-04T16:15:15Z
 Object: 42.60000,-79.70000
   Color: 255 255 255
   Icon: 0,0,70,1,4,1.0, ""
@@ -6233,7 +6253,7 @@ Object: 43.20000,-79.80000
   Text: 16, 12, 1, "248"
 End:
 
-TimeRange: 2026-12-04T12:00:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:00:00Z 2026-12-04T16:15:15Z
 Object: 43.20000,-79.80000
   Color: 255 255 255
   Icon: 0,0,50,1,2,1.0, ""
@@ -6538,7 +6558,7 @@ Object: 41.73000,-86.93000
   Text: 0, -20, 1, "G12"
 End:
 
-TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:15:15Z
 Object: 41.73000,-86.93000
   Color: 255 255 255
   Icon: 0,0,120,1,3,1.0, ""
@@ -6752,7 +6772,7 @@ Object: 45.05000,-83.45000
   Text: -16, 12, 1, "44"
 End:
 
-TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:15:15Z
 Object: 45.05000,-83.45000
   Color: 255 255 255
   Icon: 0,0,110,1,4,1.0, ""
@@ -6924,7 +6944,7 @@ Object: 42.40000,-86.29000
   Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:30 UTC | Station: SVNM4 | Type: C-MAN | Temp: MF | Dewpt: MF | RH: M | Wind: 100@9KT | Peak Gust 1hr: 14KT @ 11:40Z | Vis: N/A | SLP: Mmb | Pres Tend: N/A | Waves: N/A"
 End:
 
-TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:15:15Z
 Object: 42.40000,-86.29000
   Color: 255 255 255
   Icon: 0,0,100,1,3,1.0, ""
@@ -7228,7 +7248,7 @@ Object: 43.22700,-86.33900
   Text: 0, -20, 1, "G18"
 End:
 
-TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:15:15Z
 Object: 43.22700,-86.33900
   Color: 255 255 255
   Icon: 0,0,130,1,5,1.0, ""
@@ -7438,7 +7458,7 @@ Object: 42.58889,-87.80861
   Text: 16, 12, 1, "129"
 End:
 
-TimeRange: 2026-12-04T11:55:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T11:55:00Z 2026-12-04T12:10:00Z
 Object: 42.58889,-87.80861
   Color: 255 255 255
   Icon: 0,0,143,1,4,1.0, ""
@@ -7448,6 +7468,78 @@ Object: 42.58889,-87.80861
   Text: -16, 12, 1, "50"
   Color: 255 255 255
   Text: 16, 12, 1, "129"
+End:
+
+TimeRange: 2026-12-04T12:05:00Z 2026-12-04T12:20:00Z
+Object: 42.58889,-87.80861
+  Color: 255 255 255
+  Icon: 0,0,147,1,4,1.0, ""
+  Color: 255 255 255
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:10 UTC | Station: KNSW3 | Type: C-MAN | Temp: 49F | Dewpt: MF | RH: M | Wind: 147@15KT | Peak Gust 1hr: 21KT @ 11:10Z | Vis: N/A | SLP: 1012.9mb | Pres Tend: -2.7mb/3hr | Waves: N/A"
+  Color: 255 100 100
+  Text: -16, 12, 1, "49"
+  Color: 255 255 255
+  Text: 16, 12, 1, "129"
+End:
+
+TimeRange: 2026-12-04T12:15:00Z 2026-12-04T12:30:00Z
+Object: 42.58889,-87.80861
+  Color: 255 255 255
+  Icon: 0,0,144,1,4,1.0, ""
+  Color: 255 255 255
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:20 UTC | Station: KNSW3 | Type: C-MAN | Temp: 49F | Dewpt: MF | RH: M | Wind: 144@15KT | Peak Gust 1hr: 21KT @ 11:20Z | Vis: N/A | SLP: 1012.9mb | Pres Tend: -2.7mb/3hr | Waves: N/A"
+  Color: 255 100 100
+  Text: -16, 12, 1, "49"
+  Color: 255 255 255
+  Text: 16, 12, 1, "129"
+End:
+
+TimeRange: 2026-12-04T12:25:00Z 2026-12-04T12:40:00Z
+Object: 42.58889,-87.80861
+  Color: 255 255 255
+  Icon: 0,0,142,1,5,1.0, ""
+  Color: 255 255 255
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:30 UTC | Station: KNSW3 | Type: C-MAN | Temp: 49F | Dewpt: MF | RH: M | Wind: 142@16KT | Peak Gust 1hr: 21KT @ 11:30Z | Vis: N/A | SLP: 1012.5mb | Pres Tend: -2.7mb/3hr | Waves: N/A"
+  Color: 255 100 100
+  Text: -16, 12, 1, "49"
+  Color: 255 255 255
+  Text: 16, 12, 1, "125"
+End:
+
+TimeRange: 2026-12-04T12:35:00Z 2026-12-04T12:50:00Z
+Object: 42.58889,-87.80861
+  Color: 255 255 255
+  Icon: 0,0,143,1,4,1.0, ""
+  Color: 255 255 255
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:40 UTC | Station: KNSW3 | Type: C-MAN | Temp: 49F | Dewpt: MF | RH: M | Wind: 143@15KT | Peak Gust 1hr: 20KT @ 11:40Z | Vis: N/A | SLP: 1012.5mb | Pres Tend: -2.4mb/3hr | Waves: N/A"
+  Color: 255 100 100
+  Text: -16, 12, 1, "49"
+  Color: 255 255 255
+  Text: 16, 12, 1, "125"
+End:
+
+TimeRange: 2026-12-04T12:45:00Z 2026-12-04T13:00:00Z
+Object: 42.58889,-87.80861
+  Color: 255 255 255
+  Icon: 0,0,142,1,4,1.0, ""
+  Color: 255 255 255
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:50 UTC | Station: KNSW3 | Type: C-MAN | Temp: 49F | Dewpt: MF | RH: M | Wind: 142@14KT | Peak Gust 1hr: 19KT @ 11:50Z | Vis: N/A | SLP: 1012.2mb | Pres Tend: -2.4mb/3hr | Waves: N/A"
+  Color: 255 100 100
+  Text: -16, 12, 1, "49"
+  Color: 255 255 255
+  Text: 16, 12, 1, "122"
+End:
+
+TimeRange: 2026-12-04T12:55:00Z 2026-12-04T16:15:15Z
+Object: 42.58889,-87.80861
+  Color: 255 255 255
+  Icon: 0,0,140,1,4,1.0, ""
+  Color: 255 255 255
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 13:00 UTC | Station: KNSW3 | Type: C-MAN | Temp: 49F | Dewpt: MF | RH: M | Wind: 140@15KT | Peak Gust 1hr: 18KT @ 12:30Z | Vis: N/A | SLP: 1011.9mb | Pres Tend: -2.7mb/3hr | Waves: N/A"
+  Color: 255 100 100
+  Text: -16, 12, 1, "49"
+  Color: 255 255 255
+  Text: 16, 12, 1, "119"
 End:
 
 TimeRange: 2026-12-04T09:15:00Z 2026-12-04T09:30:00Z
@@ -7650,7 +7742,7 @@ Object: 43.05000,-87.88000
   Text: -16, 12, 1, "49"
 End:
 
-TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:15:15Z
 Object: 43.05000,-87.88000
   Color: 255 255 255
   Icon: 0,0,150,1,4,1.0, ""
@@ -7902,7 +7994,7 @@ Object: 47.18400,-87.22500
   Text: -16, -12, 1, "35"
 End:
 
-TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:15:15Z
 Object: 47.18400,-87.22500
   Color: 255 255 255
   Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:40 UTC | Station: STDM4 | Type: C-MAN | Temp: 39F | Dewpt: 35F | RH: 87% | Wind: M@22KT | Peak Gust 1hr: 25KT @ 11:40Z | Vis: N/A | SLP: 1014.4mb | Pres Tend: -2.4mb/3hr | Waves: N/A"
@@ -7934,7 +8026,7 @@ Object: 48.22300,-88.36600
   Text: 16, 12, 1, "185"
 End:
 
-TimeRange: 2026-12-04T11:55:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T11:55:00Z 2026-12-04T16:15:15Z
 Object: 48.22300,-88.36600
   Color: 255 255 255
   Icon: 0,0,121,1,5,1.0, ""
@@ -8226,7 +8318,7 @@ Object: 47.08000,-90.73000
   Text: -16, -12, 1, "34"
 End:
 
-TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:15:15Z
 Object: 47.08000,-90.73000
   Color: 255 255 255
   Icon: 0,0,93,1,5,1.0, ""
@@ -8520,7 +8612,7 @@ Object: 43.75000,-87.69000
   Text: -16, -12, 1, "49"
 End:
 
-TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:15:15Z
 Object: 43.75000,-87.69000
   Color: 255 255 255
   Icon: 0,0,120,1,4,1.0, ""
@@ -8554,7 +8646,7 @@ Object: 47.86700,-89.31300
   Text: -16, 12, 1, "39"
 End:
 
-TimeRange: 2026-12-04T11:55:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T11:55:00Z 2026-12-04T16:15:15Z
 Object: 47.86700,-89.31300
   Color: 255 255 255
   Icon: 0,0,83,1,3,1.0, ""
@@ -8804,7 +8896,7 @@ Object: 42.00000,-87.50000
   Text: -16, -12, 1, "49"
 End:
 
-TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:35:00Z 2026-12-04T16:15:15Z
 Object: 42.00000,-87.50000
   Color: 255 255 255
   Icon: 0,0,130,1,5,1.0, ""
@@ -8816,7 +8908,7 @@ Object: 42.00000,-87.50000
   Text: -16, -12, 1, "49"
 End:
 
-TimeRange: 2026-12-04T09:55:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T09:55:00Z 2026-12-04T16:15:15Z
 Object: 41.91200,-87.62400
   Color: 255 255 255
   Icon: 0,0,110,1,3,1.0, ""
@@ -8878,7 +8970,7 @@ Object: 45.77300,-84.13700
   Text: -16, -12, 1, "33"
 End:
 
-TimeRange: 2026-12-04T11:55:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T11:55:00Z 2026-12-04T16:15:15Z
 Object: 45.77300,-84.13700
   Color: 255 255 255
   Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:00 UTC | Station: SRLM4 | Type: C-MAN | Temp: 40F | Dewpt: 34F | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: Mmb | Pres Tend: N/A | Waves: N/A"
@@ -9052,7 +9144,7 @@ Object: 45.03500,-83.19400
   Text: -16, 12, 1, "44"
 End:
 
-TimeRange: 2026-12-04T11:55:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T11:55:00Z 2026-12-04T16:15:15Z
 Object: 45.03500,-83.19400
   Color: 255 255 255
   Icon: 0,0,100,1,5,1.0, ""
@@ -9062,7 +9154,7 @@ Object: 45.03500,-83.19400
   Text: -16, 12, 1, "44"
 End:
 
-TimeRange: 2026-12-04T09:55:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T09:55:00Z 2026-12-04T16:15:15Z
 Object: 41.97639,-87.64750
   Color: 255 255 255
   Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 10:00 UTC | Station: FSTI2 | Type: C-MAN | Temp: 49F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: Mmb | Pres Tend: N/A | Waves: N/A"
@@ -9078,7 +9170,7 @@ Object: 46.48450,-84.63089
   Color: 255 255 255
   Icon: 0,0,109,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:18 UTC | Station: PTIM4 | Type: NOS-WLON | Temp: 35F | Dewpt: MF | RH: M | Wind: 109@14G22KT | Peak Gust 1hr: 23KT @ 09:12Z | Vis: N/A | SLP: 1022.4mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:18 UTC | Station: PTIM4 | Type: NOS-WLON | Temp: 35F | Dewpt: MF | RH: M | Wind: 109@14G22KT | Peak Gust 1hr: 22KT @ 09:18Z | Vis: N/A | SLP: 1022.4mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "35"
   Color: 255 255 255
@@ -9092,7 +9184,7 @@ Object: 46.48450,-84.63089
   Color: 255 255 255
   Icon: 0,0,106,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:24 UTC | Station: PTIM4 | Type: NOS-WLON | Temp: 35F | Dewpt: MF | RH: M | Wind: 106@18G22KT | Peak Gust 1hr: 23KT @ 09:12Z | Vis: N/A | SLP: 1022.4mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:24 UTC | Station: PTIM4 | Type: NOS-WLON | Temp: 35F | Dewpt: MF | RH: M | Wind: 106@18G22KT | Peak Gust 1hr: 22KT @ 09:18Z | Vis: N/A | SLP: 1022.4mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "35"
   Color: 255 255 255
@@ -9106,7 +9198,7 @@ Object: 46.48450,-84.63089
   Color: 255 255 255
   Icon: 0,0,99,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:30 UTC | Station: PTIM4 | Type: NOS-WLON | Temp: 35F | Dewpt: MF | RH: M | Wind: 099@19KT | Peak Gust 1hr: 23KT @ 09:12Z | Vis: N/A | SLP: 1022.0mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:30 UTC | Station: PTIM4 | Type: NOS-WLON | Temp: 35F | Dewpt: MF | RH: M | Wind: 099@19KT | Peak Gust 1hr: 22KT @ 09:18Z | Vis: N/A | SLP: 1022.0mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "35"
   Color: 255 255 255
@@ -9118,7 +9210,7 @@ Object: 46.48450,-84.63089
   Color: 255 255 255
   Icon: 0,0,107,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:36 UTC | Station: PTIM4 | Type: NOS-WLON | Temp: 35F | Dewpt: MF | RH: M | Wind: 107@16G21KT | Peak Gust 1hr: 23KT @ 09:12Z | Vis: N/A | SLP: 1022.4mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:36 UTC | Station: PTIM4 | Type: NOS-WLON | Temp: 35F | Dewpt: MF | RH: M | Wind: 107@16G21KT | Peak Gust 1hr: 22KT @ 09:18Z | Vis: N/A | SLP: 1022.4mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "35"
   Color: 255 255 255
@@ -9132,7 +9224,7 @@ Object: 46.48450,-84.63089
   Color: 255 255 255
   Icon: 0,0,107,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:42 UTC | Station: PTIM4 | Type: NOS-WLON | Temp: 36F | Dewpt: MF | RH: M | Wind: 107@16G22KT | Peak Gust 1hr: 23KT @ 09:12Z | Vis: N/A | SLP: 1022.4mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:42 UTC | Station: PTIM4 | Type: NOS-WLON | Temp: 36F | Dewpt: MF | RH: M | Wind: 107@16G22KT | Peak Gust 1hr: 22KT @ 09:18Z | Vis: N/A | SLP: 1022.4mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "36"
   Color: 255 255 255
@@ -9146,7 +9238,7 @@ Object: 46.48450,-84.63089
   Color: 255 255 255
   Icon: 0,0,102,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:48 UTC | Station: PTIM4 | Type: NOS-WLON | Temp: 36F | Dewpt: MF | RH: M | Wind: 102@17G22KT | Peak Gust 1hr: 23KT @ 09:12Z | Vis: N/A | SLP: 1022.0mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:48 UTC | Station: PTIM4 | Type: NOS-WLON | Temp: 36F | Dewpt: MF | RH: M | Wind: 102@17G22KT | Peak Gust 1hr: 22KT @ 09:18Z | Vis: N/A | SLP: 1022.0mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "36"
   Color: 255 255 255
@@ -9160,7 +9252,7 @@ Object: 46.48450,-84.63089
   Color: 255 255 255
   Icon: 0,0,108,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:54 UTC | Station: PTIM4 | Type: NOS-WLON | Temp: 36F | Dewpt: MF | RH: M | Wind: 108@16G22KT | Peak Gust 1hr: 23KT @ 09:12Z | Vis: N/A | SLP: 1022.0mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:54 UTC | Station: PTIM4 | Type: NOS-WLON | Temp: 36F | Dewpt: MF | RH: M | Wind: 108@16G22KT | Peak Gust 1hr: 22KT @ 09:18Z | Vis: N/A | SLP: 1022.0mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "36"
   Color: 255 255 255
@@ -9336,7 +9428,7 @@ Object: 46.48450,-84.63089
   Color: 255 255 255
   Icon: 0,0,104,1,6,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: PTIM4 | Type: NOS-WLON | Temp: 36F | Dewpt: MF | RH: M | Wind: 104@23G27KT | Peak Gust 1hr: 30KT @ 10:36Z | Vis: N/A | SLP: 1021.3mb | Pres Tend: -1.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: PTIM4 | Type: NOS-WLON | Temp: 36F | Dewpt: MF | RH: M | Wind: 104@23G27KT | Peak Gust 1hr: 30KT @ 10:36Z | Vis: N/A | SLP: 1021.3mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "36"
   Color: 255 255 255
@@ -9539,7 +9631,7 @@ Object: 46.48450,-84.63089
   Text: 0, -20, 1, "G28"
 End:
 
-TimeRange: 2026-12-04T12:37:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:37:00Z 2026-12-04T16:15:15Z
 Object: 46.48450,-84.63089
   Color: 255 255 255
   Icon: 0,0,105,1,6,1.0, ""
@@ -9556,7 +9648,7 @@ Object: 45.99250,-83.89820
   Color: 255 255 255
   Icon: 0,0,121,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:18 UTC | Station: DTLM4 | Type: NOS-WLON | Temp: 37F | Dewpt: MF | RH: M | Wind: 121@7KT | Peak Gust 1hr: 10KT @ 09:12Z | Vis: N/A | SLP: 1023.4mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:18 UTC | Station: DTLM4 | Type: NOS-WLON | Temp: 37F | Dewpt: MF | RH: M | Wind: 121@7KT | Peak Gust 1hr: 10KT @ 09:18Z | Vis: N/A | SLP: 1023.4mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "37"
   Color: 255 255 255
@@ -9568,7 +9660,7 @@ Object: 45.99250,-83.89820
   Color: 255 255 255
   Icon: 0,0,121,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:24 UTC | Station: DTLM4 | Type: NOS-WLON | Temp: 37F | Dewpt: MF | RH: M | Wind: 121@8KT | Peak Gust 1hr: 10KT @ 09:12Z | Vis: N/A | SLP: 1023.4mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:24 UTC | Station: DTLM4 | Type: NOS-WLON | Temp: 37F | Dewpt: MF | RH: M | Wind: 121@8KT | Peak Gust 1hr: 10KT @ 09:18Z | Vis: N/A | SLP: 1023.4mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "37"
   Color: 255 255 255
@@ -9792,7 +9884,7 @@ Object: 45.99250,-83.89820
   Color: 255 255 255
   Icon: 0,0,115,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: DTLM4 | Type: NOS-WLON | Temp: 37F | Dewpt: MF | RH: M | Wind: 115@10KT | Peak Gust 1hr: 15KT @ 10:30Z | Vis: N/A | SLP: 1022.7mb | Pres Tend: -0.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: DTLM4 | Type: NOS-WLON | Temp: 37F | Dewpt: MF | RH: M | Wind: 115@10KT | Peak Gust 1hr: 15KT @ 10:30Z | Vis: N/A | SLP: 1022.7mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "37"
   Color: 255 255 255
@@ -9995,7 +10087,7 @@ Object: 45.99250,-83.89820
   Text: 16, 12, 1, "217"
 End:
 
-TimeRange: 2026-12-04T12:55:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:55:00Z 2026-12-04T16:15:15Z
 Object: 45.99250,-83.89820
   Color: 255 255 255
   Icon: 0,0,109,1,3,1.0, ""
@@ -10012,7 +10104,7 @@ Object: 46.48572,-84.30183
   Color: 255 255 255
   Icon: 0,0,99,1,2,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:18 UTC | Station: LTRM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 099@5KT | Peak Gust 1hr: 9KT @ 09:12Z | Vis: N/A | SLP: 1023.4mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:18 UTC | Station: LTRM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 099@5KT | Peak Gust 1hr: 7KT @ 09:18Z | Vis: N/A | SLP: 1023.4mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "34"
   Color: 255 255 255
@@ -10024,7 +10116,7 @@ Object: 46.48572,-84.30183
   Color: 255 255 255
   Icon: 0,0,102,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:24 UTC | Station: LTRM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 102@4KT | Peak Gust 1hr: 9KT @ 09:12Z | Vis: N/A | SLP: 1023.4mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:24 UTC | Station: LTRM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 102@4KT | Peak Gust 1hr: 8KT @ 09:24Z | Vis: N/A | SLP: 1023.4mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "34"
   Color: 255 255 255
@@ -10036,7 +10128,7 @@ Object: 46.48572,-84.30183
   Color: 255 255 255
   Icon: 0,0,91,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:30 UTC | Station: LTRM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 091@6KT | Peak Gust 1hr: 9KT @ 09:12Z | Vis: N/A | SLP: 1023.4mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:30 UTC | Station: LTRM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 091@6KT | Peak Gust 1hr: 8KT @ 09:24Z | Vis: N/A | SLP: 1023.4mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "34"
   Color: 255 255 255
@@ -10048,7 +10140,7 @@ Object: 46.48572,-84.30183
   Color: 255 255 255
   Icon: 0,0,80,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:36 UTC | Station: LTRM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 080@6KT | Peak Gust 1hr: 9KT @ 09:12Z | Vis: N/A | SLP: 1023.0mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:36 UTC | Station: LTRM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 080@6KT | Peak Gust 1hr: 8KT @ 09:24Z | Vis: N/A | SLP: 1023.0mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "34"
   Color: 255 255 255
@@ -10060,7 +10152,7 @@ Object: 46.48572,-84.30183
   Color: 255 255 255
   Icon: 0,0,127,1,2,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:42 UTC | Station: LTRM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 127@5KT | Peak Gust 1hr: 9KT @ 09:12Z | Vis: N/A | SLP: 1023.4mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:42 UTC | Station: LTRM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 127@5KT | Peak Gust 1hr: 8KT @ 09:24Z | Vis: N/A | SLP: 1023.4mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "34"
   Color: 255 255 255
@@ -10072,7 +10164,7 @@ Object: 46.48572,-84.30183
   Color: 255 255 255
   Icon: 0,0,129,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:48 UTC | Station: LTRM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 129@6KT | Peak Gust 1hr: 9KT @ 09:12Z | Vis: N/A | SLP: 1023.4mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:48 UTC | Station: LTRM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 129@6KT | Peak Gust 1hr: 8KT @ 09:24Z | Vis: N/A | SLP: 1023.4mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "34"
   Color: 255 255 255
@@ -10240,7 +10332,7 @@ Object: 46.48572,-84.30183
   Color: 255 255 255
   Icon: 0,0,105,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: LTRM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 105@8KT | Peak Gust 1hr: 10KT @ 10:12Z | Vis: N/A | SLP: 1022.7mb | Pres Tend: -0.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: LTRM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 105@8KT | Peak Gust 1hr: 10KT @ 10:12Z | Vis: N/A | SLP: 1022.7mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "34"
   Color: 255 255 255
@@ -10455,7 +10547,7 @@ Object: 46.48572,-84.30183
   Text: 0, -20, 1, "G11"
 End:
 
-TimeRange: 2026-12-04T12:55:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:55:00Z 2026-12-04T16:15:15Z
 Object: 46.48572,-84.30183
   Color: 255 255 255
   Icon: 0,0,117,1,4,1.0, ""
@@ -10676,7 +10768,7 @@ Object: 46.26480,-84.19120
   Color: 255 255 255
   Icon: 0,0,93,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: RCKM4 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 093@8KT | Peak Gust 1hr: 13KT @ 10:18Z | Vis: N/A | SLP: 1021.7mb | Pres Tend: -1.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: RCKM4 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 093@8KT | Peak Gust 1hr: 13KT @ 10:18Z | Vis: N/A | SLP: 1021.7mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 255 255
   Text: 16, 12, 1, "217"
 End:
@@ -10686,7 +10778,7 @@ Object: 46.26480,-84.19120
   Color: 255 255 255
   Icon: 0,0,104,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:18 UTC | Station: RCKM4 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 104@8G12KT | Peak Gust 1hr: 13KT @ 10:18Z | Vis: N/A | SLP: 1022.0mb | Pres Tend: -0.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:18 UTC | Station: RCKM4 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 104@8G12KT | Peak Gust 1hr: 13KT @ 10:18Z | Vis: N/A | SLP: 1022.0mb | Pres Tend: -0.3mb/3hr | Waves: N/A"
   Color: 255 255 255
   Text: 16, 12, 1, "220"
   Color: 255 255 0
@@ -10698,7 +10790,7 @@ Object: 46.26480,-84.19120
   Color: 255 255 255
   Icon: 0,0,106,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:24 UTC | Station: RCKM4 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 106@8KT | Peak Gust 1hr: 12KT @ 10:24Z | Vis: N/A | SLP: 1022.0mb | Pres Tend: -0.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:24 UTC | Station: RCKM4 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 106@8KT | Peak Gust 1hr: 12KT @ 10:24Z | Vis: N/A | SLP: 1022.0mb | Pres Tend: -0.3mb/3hr | Waves: N/A"
   Color: 255 255 255
   Text: 16, 12, 1, "220"
 End:
@@ -10708,7 +10800,7 @@ Object: 46.26480,-84.19120
   Color: 255 255 255
   Icon: 0,0,101,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:30 UTC | Station: RCKM4 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 101@11KT | Peak Gust 1hr: 13KT @ 11:30Z | Vis: N/A | SLP: 1021.7mb | Pres Tend: -1.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:30 UTC | Station: RCKM4 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 101@11KT | Peak Gust 1hr: 13KT @ 11:30Z | Vis: N/A | SLP: 1021.7mb | Pres Tend: -0.7mb/3hr | Waves: N/A"
   Color: 255 255 255
   Text: 16, 12, 1, "217"
 End:
@@ -10718,7 +10810,7 @@ Object: 46.26480,-84.19120
   Color: 255 255 255
   Icon: 0,0,86,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:36 UTC | Station: RCKM4 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 086@9KT | Peak Gust 1hr: 13KT @ 11:30Z | Vis: N/A | SLP: 1021.7mb | Pres Tend: -1.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:36 UTC | Station: RCKM4 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 086@9KT | Peak Gust 1hr: 13KT @ 11:30Z | Vis: N/A | SLP: 1021.7mb | Pres Tend: -0.7mb/3hr | Waves: N/A"
   Color: 255 255 255
   Text: 16, 12, 1, "217"
 End:
@@ -10728,7 +10820,7 @@ Object: 46.26480,-84.19120
   Color: 255 255 255
   Icon: 0,0,87,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:42 UTC | Station: RCKM4 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 087@8KT | Peak Gust 1hr: 13KT @ 11:30Z | Vis: N/A | SLP: 1021.7mb | Pres Tend: -1.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:42 UTC | Station: RCKM4 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 087@8KT | Peak Gust 1hr: 13KT @ 11:30Z | Vis: N/A | SLP: 1021.7mb | Pres Tend: -0.7mb/3hr | Waves: N/A"
   Color: 255 255 255
   Text: 16, 12, 1, "217"
 End:
@@ -10738,7 +10830,7 @@ Object: 46.26480,-84.19120
   Color: 255 255 255
   Icon: 0,0,88,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:48 UTC | Station: RCKM4 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 088@10KT | Peak Gust 1hr: 13KT @ 11:30Z | Vis: N/A | SLP: 1021.3mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:48 UTC | Station: RCKM4 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 088@10KT | Peak Gust 1hr: 13KT @ 11:30Z | Vis: N/A | SLP: 1021.3mb | Pres Tend: -1.0mb/3hr | Waves: N/A"
   Color: 255 255 255
   Text: 16, 12, 1, "213"
 End:
@@ -10748,7 +10840,7 @@ Object: 46.26480,-84.19120
   Color: 255 255 255
   Icon: 0,0,92,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:54 UTC | Station: RCKM4 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 092@10KT | Peak Gust 1hr: 13KT @ 11:30Z | Vis: N/A | SLP: 1021.0mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:54 UTC | Station: RCKM4 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 092@10KT | Peak Gust 1hr: 13KT @ 11:30Z | Vis: N/A | SLP: 1021.0mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
   Color: 255 255 255
   Text: 16, 12, 1, "210"
 End:
@@ -10758,7 +10850,7 @@ Object: 46.26480,-84.19120
   Color: 255 255 255
   Icon: 0,0,93,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:00 UTC | Station: RCKM4 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 093@10KT | Peak Gust 1hr: 13KT @ 11:30Z | Vis: N/A | SLP: 1021.3mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:00 UTC | Station: RCKM4 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 093@10KT | Peak Gust 1hr: 13KT @ 11:30Z | Vis: N/A | SLP: 1021.3mb | Pres Tend: -1.0mb/3hr | Waves: N/A"
   Color: 255 255 255
   Text: 16, 12, 1, "213"
 End:
@@ -10768,7 +10860,7 @@ Object: 46.26480,-84.19120
   Color: 255 255 255
   Icon: 0,0,92,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:06 UTC | Station: RCKM4 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 092@10KT | Peak Gust 1hr: 13KT @ 11:30Z | Vis: N/A | SLP: 1021.3mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:06 UTC | Station: RCKM4 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 092@10KT | Peak Gust 1hr: 13KT @ 11:30Z | Vis: N/A | SLP: 1021.3mb | Pres Tend: -1.0mb/3hr | Waves: N/A"
   Color: 255 255 255
   Text: 16, 12, 1, "213"
 End:
@@ -10778,7 +10870,7 @@ Object: 46.26480,-84.19120
   Color: 255 255 255
   Icon: 0,0,88,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:12 UTC | Station: RCKM4 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 088@10KT | Peak Gust 1hr: 13KT @ 11:30Z | Vis: N/A | SLP: 1021.0mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:12 UTC | Station: RCKM4 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 088@10KT | Peak Gust 1hr: 13KT @ 11:30Z | Vis: N/A | SLP: 1021.0mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
   Color: 255 255 255
   Text: 16, 12, 1, "210"
 End:
@@ -10827,7 +10919,7 @@ Object: 46.26480,-84.19120
   Text: 0, -20, 1, "G16"
 End:
 
-TimeRange: 2026-12-04T12:37:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:37:00Z 2026-12-04T16:15:15Z
 Object: 46.26480,-84.19120
   Color: 255 255 255
   Icon: 0,0,95,1,4,1.0, ""
@@ -10844,7 +10936,7 @@ Object: 46.50111,-84.37261
   Color: 255 255 255
   Icon: 0,0,89,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:18 UTC | Station: SWPM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 089@7G11KT | Peak Gust 1hr: 11KT @ 09:12Z | Vis: N/A | SLP: 1022.7mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:18 UTC | Station: SWPM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 089@7G11KT | Peak Gust 1hr: 11KT @ 09:18Z | Vis: N/A | SLP: 1022.7mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "34"
   Color: 255 255 255
@@ -10858,7 +10950,7 @@ Object: 46.50111,-84.37261
   Color: 255 255 255
   Icon: 0,0,92,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:24 UTC | Station: SWPM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 092@9KT | Peak Gust 1hr: 11KT @ 09:12Z | Vis: N/A | SLP: 1022.7mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:24 UTC | Station: SWPM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 092@9KT | Peak Gust 1hr: 11KT @ 09:18Z | Vis: N/A | SLP: 1022.7mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "34"
   Color: 255 255 255
@@ -11088,7 +11180,7 @@ Object: 46.50111,-84.37261
   Color: 255 255 255
   Icon: 0,0,99,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: SWPM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 099@8KT | Peak Gust 1hr: 16KT @ 10:48Z | Vis: N/A | SLP: 1022.4mb | Pres Tend: -0.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: SWPM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 099@8KT | Peak Gust 1hr: 16KT @ 10:48Z | Vis: N/A | SLP: 1022.4mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "34"
   Color: 255 255 255
@@ -11100,7 +11192,7 @@ Object: 46.50111,-84.37261
   Color: 255 255 255
   Icon: 0,0,103,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:18 UTC | Station: SWPM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 103@8KT | Peak Gust 1hr: 16KT @ 10:48Z | Vis: N/A | SLP: 1022.0mb | Pres Tend: -1.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:18 UTC | Station: SWPM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 103@8KT | Peak Gust 1hr: 16KT @ 10:48Z | Vis: N/A | SLP: 1022.0mb | Pres Tend: -0.7mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "34"
   Color: 255 255 255
@@ -11112,7 +11204,7 @@ Object: 46.50111,-84.37261
   Color: 255 255 255
   Icon: 0,0,92,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:24 UTC | Station: SWPM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 092@8G13KT | Peak Gust 1hr: 16KT @ 10:48Z | Vis: N/A | SLP: 1022.0mb | Pres Tend: -1.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:24 UTC | Station: SWPM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 092@8G13KT | Peak Gust 1hr: 16KT @ 10:48Z | Vis: N/A | SLP: 1022.0mb | Pres Tend: -0.7mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "34"
   Color: 255 255 255
@@ -11126,7 +11218,7 @@ Object: 46.50111,-84.37261
   Color: 255 255 255
   Icon: 0,0,97,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:30 UTC | Station: SWPM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 097@10G16KT | Peak Gust 1hr: 16KT @ 10:48Z | Vis: N/A | SLP: 1022.0mb | Pres Tend: -1.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:30 UTC | Station: SWPM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 097@10G16KT | Peak Gust 1hr: 16KT @ 10:48Z | Vis: N/A | SLP: 1022.0mb | Pres Tend: -0.7mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "34"
   Color: 255 255 255
@@ -11140,7 +11232,7 @@ Object: 46.50111,-84.37261
   Color: 255 255 255
   Icon: 0,0,105,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:36 UTC | Station: SWPM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 105@10KT | Peak Gust 1hr: 16KT @ 10:48Z | Vis: N/A | SLP: 1022.0mb | Pres Tend: -1.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:36 UTC | Station: SWPM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 105@10KT | Peak Gust 1hr: 16KT @ 10:48Z | Vis: N/A | SLP: 1022.0mb | Pres Tend: -0.7mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "34"
   Color: 255 255 255
@@ -11152,7 +11244,7 @@ Object: 46.50111,-84.37261
   Color: 255 255 255
   Icon: 0,0,101,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:42 UTC | Station: SWPM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 101@11G16KT | Peak Gust 1hr: 16KT @ 10:48Z | Vis: N/A | SLP: 1021.7mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:42 UTC | Station: SWPM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 101@11G16KT | Peak Gust 1hr: 16KT @ 10:48Z | Vis: N/A | SLP: 1021.7mb | Pres Tend: -1.0mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "34"
   Color: 255 255 255
@@ -11166,7 +11258,7 @@ Object: 46.50111,-84.37261
   Color: 255 255 255
   Icon: 0,0,109,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:48 UTC | Station: SWPM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 109@10G16KT | Peak Gust 1hr: 16KT @ 10:48Z | Vis: N/A | SLP: 1021.3mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:48 UTC | Station: SWPM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 109@10G16KT | Peak Gust 1hr: 16KT @ 10:48Z | Vis: N/A | SLP: 1021.3mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "34"
   Color: 255 255 255
@@ -11180,7 +11272,7 @@ Object: 46.50111,-84.37261
   Color: 255 255 255
   Icon: 0,0,99,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:54 UTC | Station: SWPM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 099@12G16KT | Peak Gust 1hr: 16KT @ 11:30Z | Vis: N/A | SLP: 1021.3mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:54 UTC | Station: SWPM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 099@12G16KT | Peak Gust 1hr: 16KT @ 11:30Z | Vis: N/A | SLP: 1021.3mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "34"
   Color: 255 255 255
@@ -11194,7 +11286,7 @@ Object: 46.50111,-84.37261
   Color: 255 255 255
   Icon: 0,0,103,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:00 UTC | Station: SWPM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 103@8G14KT | Peak Gust 1hr: 16KT @ 11:30Z | Vis: N/A | SLP: 1021.3mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:00 UTC | Station: SWPM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 103@8G14KT | Peak Gust 1hr: 16KT @ 11:30Z | Vis: N/A | SLP: 1021.3mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "34"
   Color: 255 255 255
@@ -11208,7 +11300,7 @@ Object: 46.50111,-84.37261
   Color: 255 255 255
   Icon: 0,0,110,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:06 UTC | Station: SWPM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 110@10G14KT | Peak Gust 1hr: 16KT @ 11:30Z | Vis: N/A | SLP: 1021.3mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:06 UTC | Station: SWPM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 110@10G14KT | Peak Gust 1hr: 16KT @ 11:30Z | Vis: N/A | SLP: 1021.3mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "34"
   Color: 255 255 255
@@ -11222,7 +11314,7 @@ Object: 46.50111,-84.37261
   Color: 255 255 255
   Icon: 0,0,107,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:12 UTC | Station: SWPM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 107@12G18KT | Peak Gust 1hr: 18KT @ 12:12Z | Vis: N/A | SLP: 1021.3mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:12 UTC | Station: SWPM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 107@12G18KT | Peak Gust 1hr: 18KT @ 12:12Z | Vis: N/A | SLP: 1021.3mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "34"
   Color: 255 255 255
@@ -11287,7 +11379,7 @@ Object: 46.50111,-84.37261
   Text: 0, -20, 1, "G16"
 End:
 
-TimeRange: 2026-12-04T12:37:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:37:00Z 2026-12-04T16:15:15Z
 Object: 46.50111,-84.37261
   Color: 255 255 255
   Icon: 0,0,102,1,4,1.0, ""
@@ -11306,7 +11398,7 @@ Object: 43.94736,-86.44161
   Color: 255 255 255
   Icon: 0,0,114,1,2,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:18 UTC | Station: LDTM4 | Type: NOS-WLON | Temp: 47F | Dewpt: MF | RH: M | Wind: 114@2KT | Peak Gust 1hr: 7KT @ 09:12Z | Vis: N/A | SLP: 1017.6mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:18 UTC | Station: LDTM4 | Type: NOS-WLON | Temp: 47F | Dewpt: MF | RH: M | Wind: 114@2KT | Peak Gust 1hr: 7KT @ 09:18Z | Vis: N/A | SLP: 1017.6mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "47"
   Color: 255 255 255
@@ -11318,7 +11410,7 @@ Object: 43.94736,-86.44161
   Color: 255 255 255
   Icon: 0,0,78,1,2,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:24 UTC | Station: LDTM4 | Type: NOS-WLON | Temp: 47F | Dewpt: MF | RH: M | Wind: 078@3KT | Peak Gust 1hr: 7KT @ 09:12Z | Vis: N/A | SLP: 1017.3mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:24 UTC | Station: LDTM4 | Type: NOS-WLON | Temp: 47F | Dewpt: MF | RH: M | Wind: 078@3KT | Peak Gust 1hr: 7KT @ 09:18Z | Vis: N/A | SLP: 1017.3mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "47"
   Color: 255 255 255
@@ -11330,7 +11422,7 @@ Object: 43.94736,-86.44161
   Color: 255 255 255
   Icon: 0,0,88,1,2,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:30 UTC | Station: LDTM4 | Type: NOS-WLON | Temp: 48F | Dewpt: MF | RH: M | Wind: 088@3KT | Peak Gust 1hr: 7KT @ 09:12Z | Vis: N/A | SLP: 1017.3mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:30 UTC | Station: LDTM4 | Type: NOS-WLON | Temp: 48F | Dewpt: MF | RH: M | Wind: 088@3KT | Peak Gust 1hr: 7KT @ 09:18Z | Vis: N/A | SLP: 1017.3mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "48"
   Color: 255 255 255
@@ -11550,7 +11642,7 @@ Object: 43.94736,-86.44161
   Color: 255 255 255
   Icon: 0,0,98,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: LDTM4 | Type: NOS-WLON | Temp: 49F | Dewpt: MF | RH: M | Wind: 098@6G10KT | Peak Gust 1hr: 13KT @ 10:18Z | Vis: N/A | SLP: 1016.3mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: LDTM4 | Type: NOS-WLON | Temp: 49F | Dewpt: MF | RH: M | Wind: 098@6G10KT | Peak Gust 1hr: 13KT @ 10:18Z | Vis: N/A | SLP: 1016.3mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "49"
   Color: 255 255 255
@@ -11777,7 +11869,7 @@ Object: 43.94736,-86.44161
   Text: 0, -20, 1, "G14"
 End:
 
-TimeRange: 2026-12-04T12:55:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:55:00Z 2026-12-04T16:15:15Z
 Object: 43.94736,-86.44161
   Color: 255 255 255
   Icon: 0,0,92,1,3,1.0, ""
@@ -11796,7 +11888,7 @@ Object: 46.77570,-92.09200
   Color: 255 255 255
   Icon: 0,0,69,1,6,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:18 UTC | Station: DULM5 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 069@14G23KT | Peak Gust 1hr: 23KT @ 09:12Z | Vis: N/A | SLP: 1015.6mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:18 UTC | Station: DULM5 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 069@14G23KT | Peak Gust 1hr: 23KT @ 09:18Z | Vis: N/A | SLP: 1015.6mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "42"
   Color: 255 255 255
@@ -11810,7 +11902,7 @@ Object: 46.77570,-92.09200
   Color: 255 255 255
   Icon: 0,0,70,1,6,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:24 UTC | Station: DULM5 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 070@15G23KT | Peak Gust 1hr: 23KT @ 09:12Z | Vis: N/A | SLP: 1015.6mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:24 UTC | Station: DULM5 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 070@15G23KT | Peak Gust 1hr: 23KT @ 09:18Z | Vis: N/A | SLP: 1015.6mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "42"
   Color: 255 255 255
@@ -11824,7 +11916,7 @@ Object: 46.77570,-92.09200
   Color: 255 255 255
   Icon: 0,0,72,1,6,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:30 UTC | Station: DULM5 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 072@16G23KT | Peak Gust 1hr: 23KT @ 09:12Z | Vis: N/A | SLP: 1015.6mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:30 UTC | Station: DULM5 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 072@16G23KT | Peak Gust 1hr: 23KT @ 09:18Z | Vis: N/A | SLP: 1015.6mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "42"
   Color: 255 255 255
@@ -12062,7 +12154,7 @@ Object: 46.77570,-92.09200
   Color: 255 255 255
   Icon: 0,0,71,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: DULM5 | Type: NOS-WLON | Temp: 41F | Dewpt: MF | RH: M | Wind: 071@14G20KT | Peak Gust 1hr: 23KT @ 10:12Z | Vis: N/A | SLP: 1014.2mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: DULM5 | Type: NOS-WLON | Temp: 41F | Dewpt: MF | RH: M | Wind: 071@14G20KT | Peak Gust 1hr: 23KT @ 10:12Z | Vis: N/A | SLP: 1014.2mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "41"
   Color: 255 255 255
@@ -12295,7 +12387,7 @@ Object: 46.77570,-92.09200
   Text: 0, -20, 1, "G16"
 End:
 
-TimeRange: 2026-12-04T12:55:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:55:00Z 2026-12-04T16:15:15Z
 Object: 46.77570,-92.09200
   Color: 255 255 255
   Icon: 0,0,64,1,5,1.0, ""
@@ -12314,7 +12406,7 @@ Object: 41.72986,-87.53839
   Color: 255 255 255
   Icon: 0,0,114,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:18 UTC | Station: CMTI2 | Type: NOS-WLON | Temp: 49F | Dewpt: MF | RH: M | Wind: 114@4KT | Peak Gust 1hr: 10KT @ 09:12Z | Vis: N/A | SLP: 1015.2mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:18 UTC | Station: CMTI2 | Type: NOS-WLON | Temp: 49F | Dewpt: MF | RH: M | Wind: 114@4KT | Peak Gust 1hr: 8KT @ 09:18Z | Vis: N/A | SLP: 1015.2mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "49"
   Color: 255 255 255
@@ -12326,7 +12418,7 @@ Object: 41.72986,-87.53839
   Color: 255 255 255
   Icon: 0,0,119,1,2,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:24 UTC | Station: CMTI2 | Type: NOS-WLON | Temp: 50F | Dewpt: MF | RH: M | Wind: 119@5KT | Peak Gust 1hr: 10KT @ 09:12Z | Vis: N/A | SLP: 1015.2mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:24 UTC | Station: CMTI2 | Type: NOS-WLON | Temp: 50F | Dewpt: MF | RH: M | Wind: 119@5KT | Peak Gust 1hr: 8KT @ 09:18Z | Vis: N/A | SLP: 1015.2mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "50"
   Color: 255 255 255
@@ -12338,7 +12430,7 @@ Object: 41.72986,-87.53839
   Color: 255 255 255
   Icon: 0,0,124,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:30 UTC | Station: CMTI2 | Type: NOS-WLON | Temp: 50F | Dewpt: MF | RH: M | Wind: 124@5KT | Peak Gust 1hr: 10KT @ 09:12Z | Vis: N/A | SLP: 1015.2mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:30 UTC | Station: CMTI2 | Type: NOS-WLON | Temp: 50F | Dewpt: MF | RH: M | Wind: 124@5KT | Peak Gust 1hr: 9KT @ 09:30Z | Vis: N/A | SLP: 1015.2mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "50"
   Color: 255 255 255
@@ -12350,7 +12442,7 @@ Object: 41.72986,-87.53839
   Color: 255 255 255
   Icon: 0,0,129,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:36 UTC | Station: CMTI2 | Type: NOS-WLON | Temp: 51F | Dewpt: MF | RH: M | Wind: 129@5KT | Peak Gust 1hr: 10KT @ 09:12Z | Vis: N/A | SLP: 1015.2mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:36 UTC | Station: CMTI2 | Type: NOS-WLON | Temp: 51F | Dewpt: MF | RH: M | Wind: 129@5KT | Peak Gust 1hr: 9KT @ 09:30Z | Vis: N/A | SLP: 1015.2mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "51"
   Color: 255 255 255
@@ -12362,7 +12454,7 @@ Object: 41.72986,-87.53839
   Color: 255 255 255
   Icon: 0,0,141,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:42 UTC | Station: CMTI2 | Type: NOS-WLON | Temp: 51F | Dewpt: MF | RH: M | Wind: 141@5KT | Peak Gust 1hr: 10KT @ 09:12Z | Vis: N/A | SLP: 1014.9mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:42 UTC | Station: CMTI2 | Type: NOS-WLON | Temp: 51F | Dewpt: MF | RH: M | Wind: 141@5KT | Peak Gust 1hr: 9KT @ 09:30Z | Vis: N/A | SLP: 1014.9mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "51"
   Color: 255 255 255
@@ -12556,7 +12648,7 @@ Object: 41.72986,-87.53839
   Color: 255 255 255
   Icon: 0,0,121,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: CMTI2 | Type: NOS-WLON | Temp: 49F | Dewpt: MF | RH: M | Wind: 121@6G10KT | Peak Gust 1hr: 13KT @ 10:30Z | Vis: N/A | SLP: 1013.5mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: CMTI2 | Type: NOS-WLON | Temp: 49F | Dewpt: MF | RH: M | Wind: 121@6G10KT | Peak Gust 1hr: 13KT @ 10:30Z | Vis: N/A | SLP: 1013.5mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "49"
   Color: 255 255 255
@@ -12745,7 +12837,7 @@ Object: 41.72986,-87.53839
   Text: 16, 12, 1, "122"
 End:
 
-TimeRange: 2026-12-04T12:37:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:37:00Z 2026-12-04T16:15:15Z
 Object: 41.72986,-87.53839
   Color: 255 255 255
   Icon: 0,0,105,1,3,1.0, ""
@@ -12950,7 +13042,7 @@ End:
 TimeRange: 2026-12-04T11:07:00Z 2026-12-04T11:18:00Z
 Object: 47.74783,-90.34133
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: GDMM5 | Type: NOS-WLON | Temp: 38F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1017.3mb | Pres Tend: -2.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: GDMM5 | Type: NOS-WLON | Temp: 38F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1017.3mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "38"
   Color: 255 255 255
@@ -12960,7 +13052,7 @@ End:
 TimeRange: 2026-12-04T11:13:00Z 2026-12-04T11:24:00Z
 Object: 47.74783,-90.34133
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:18 UTC | Station: GDMM5 | Type: NOS-WLON | Temp: 38F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1016.9mb | Pres Tend: -3.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:18 UTC | Station: GDMM5 | Type: NOS-WLON | Temp: 38F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1016.9mb | Pres Tend: -2.7mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "38"
   Color: 255 255 255
@@ -12970,7 +13062,7 @@ End:
 TimeRange: 2026-12-04T11:19:00Z 2026-12-04T11:30:00Z
 Object: 47.74783,-90.34133
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:24 UTC | Station: GDMM5 | Type: NOS-WLON | Temp: 38F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1016.9mb | Pres Tend: -3.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:24 UTC | Station: GDMM5 | Type: NOS-WLON | Temp: 38F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1016.9mb | Pres Tend: -2.7mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "38"
   Color: 255 255 255
@@ -12980,7 +13072,7 @@ End:
 TimeRange: 2026-12-04T11:25:00Z 2026-12-04T11:36:00Z
 Object: 47.74783,-90.34133
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:30 UTC | Station: GDMM5 | Type: NOS-WLON | Temp: 38F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1016.9mb | Pres Tend: -3.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:30 UTC | Station: GDMM5 | Type: NOS-WLON | Temp: 38F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1016.9mb | Pres Tend: -2.7mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "38"
   Color: 255 255 255
@@ -12990,7 +13082,7 @@ End:
 TimeRange: 2026-12-04T11:31:00Z 2026-12-04T11:42:00Z
 Object: 47.74783,-90.34133
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:36 UTC | Station: GDMM5 | Type: NOS-WLON | Temp: 38F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1016.9mb | Pres Tend: -3.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:36 UTC | Station: GDMM5 | Type: NOS-WLON | Temp: 38F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1016.9mb | Pres Tend: -2.7mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "38"
   Color: 255 255 255
@@ -13000,7 +13092,7 @@ End:
 TimeRange: 2026-12-04T11:37:00Z 2026-12-04T11:48:00Z
 Object: 47.74783,-90.34133
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:42 UTC | Station: GDMM5 | Type: NOS-WLON | Temp: 38F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1016.9mb | Pres Tend: -3.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:42 UTC | Station: GDMM5 | Type: NOS-WLON | Temp: 38F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1016.9mb | Pres Tend: -2.7mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "38"
   Color: 255 255 255
@@ -13010,7 +13102,7 @@ End:
 TimeRange: 2026-12-04T11:43:00Z 2026-12-04T11:54:00Z
 Object: 47.74783,-90.34133
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:48 UTC | Station: GDMM5 | Type: NOS-WLON | Temp: 38F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1017.3mb | Pres Tend: -2.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:48 UTC | Station: GDMM5 | Type: NOS-WLON | Temp: 38F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1017.3mb | Pres Tend: -2.4mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "38"
   Color: 255 255 255
@@ -13020,7 +13112,7 @@ End:
 TimeRange: 2026-12-04T11:49:00Z 2026-12-04T12:00:00Z
 Object: 47.74783,-90.34133
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:54 UTC | Station: GDMM5 | Type: NOS-WLON | Temp: 38F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1017.3mb | Pres Tend: -2.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:54 UTC | Station: GDMM5 | Type: NOS-WLON | Temp: 38F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1017.3mb | Pres Tend: -2.4mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "38"
   Color: 255 255 255
@@ -13030,7 +13122,7 @@ End:
 TimeRange: 2026-12-04T11:55:00Z 2026-12-04T12:06:00Z
 Object: 47.74783,-90.34133
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:00 UTC | Station: GDMM5 | Type: NOS-WLON | Temp: 38F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1017.3mb | Pres Tend: -2.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:00 UTC | Station: GDMM5 | Type: NOS-WLON | Temp: 38F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1017.3mb | Pres Tend: -2.4mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "38"
   Color: 255 255 255
@@ -13040,7 +13132,7 @@ End:
 TimeRange: 2026-12-04T12:01:00Z 2026-12-04T12:12:00Z
 Object: 47.74783,-90.34133
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:06 UTC | Station: GDMM5 | Type: NOS-WLON | Temp: 38F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1017.6mb | Pres Tend: -2.4mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:06 UTC | Station: GDMM5 | Type: NOS-WLON | Temp: 38F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1017.6mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "38"
   Color: 255 255 255
@@ -13050,7 +13142,7 @@ End:
 TimeRange: 2026-12-04T12:07:00Z 2026-12-04T12:18:00Z
 Object: 47.74783,-90.34133
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:12 UTC | Station: GDMM5 | Type: NOS-WLON | Temp: 39F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1017.6mb | Pres Tend: -2.4mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:12 UTC | Station: GDMM5 | Type: NOS-WLON | Temp: 39F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1017.6mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "39"
   Color: 255 255 255
@@ -13097,7 +13189,7 @@ Object: 47.74783,-90.34133
   Text: 16, 12, 1, "169"
 End:
 
-TimeRange: 2026-12-04T12:37:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:37:00Z 2026-12-04T16:15:15Z
 Object: 47.74783,-90.34133
   Color: 255 255 255
   Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:42 UTC | Station: GDMM5 | Type: NOS-WLON | Temp: 38F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1016.9mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
@@ -13350,7 +13442,7 @@ Object: 42.76811,-86.20119
   Color: 255 255 255
   Icon: 0,0,97,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: HLNM4 | Type: NOS-WLON | Temp: 50F | Dewpt: MF | RH: M | Wind: 097@10KT | Peak Gust 1hr: 13KT @ 10:30Z | Vis: N/A | SLP: 1015.9mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: HLNM4 | Type: NOS-WLON | Temp: 50F | Dewpt: MF | RH: M | Wind: 097@10KT | Peak Gust 1hr: 13KT @ 10:30Z | Vis: N/A | SLP: 1015.9mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "50"
   Color: 255 255 255
@@ -13563,7 +13655,7 @@ Object: 42.76811,-86.20119
   Text: 16, 12, 1, "146"
 End:
 
-TimeRange: 2026-12-04T12:55:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:55:00Z 2026-12-04T16:15:15Z
 Object: 42.76811,-86.20119
   Color: 255 255 255
   Icon: 0,0,91,1,4,1.0, ""
@@ -13580,7 +13672,7 @@ Object: 45.09589,-87.58994
   Color: 255 255 255
   Icon: 0,0,58,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:18 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 43F | Dewpt: MF | RH: M | Wind: 058@18G22KT | Peak Gust 1hr: 23KT @ 09:12Z | Vis: N/A | SLP: 1018.3mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:18 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 43F | Dewpt: MF | RH: M | Wind: 058@18G22KT | Peak Gust 1hr: 22KT @ 09:18Z | Vis: N/A | SLP: 1018.3mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "43"
   Color: 255 255 255
@@ -13594,7 +13686,7 @@ Object: 45.09589,-87.58994
   Color: 255 255 255
   Icon: 0,0,55,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:24 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 43F | Dewpt: MF | RH: M | Wind: 055@16G20KT | Peak Gust 1hr: 23KT @ 09:12Z | Vis: N/A | SLP: 1017.9mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:24 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 43F | Dewpt: MF | RH: M | Wind: 055@16G20KT | Peak Gust 1hr: 22KT @ 09:18Z | Vis: N/A | SLP: 1017.9mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "43"
   Color: 255 255 255
@@ -13608,7 +13700,7 @@ Object: 45.09589,-87.58994
   Color: 255 255 255
   Icon: 0,0,53,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:30 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 43F | Dewpt: MF | RH: M | Wind: 053@17G21KT | Peak Gust 1hr: 23KT @ 09:12Z | Vis: N/A | SLP: 1017.9mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:30 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 43F | Dewpt: MF | RH: M | Wind: 053@17G21KT | Peak Gust 1hr: 22KT @ 09:18Z | Vis: N/A | SLP: 1017.9mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "43"
   Color: 255 255 255
@@ -13622,7 +13714,7 @@ Object: 45.09589,-87.58994
   Color: 255 255 255
   Icon: 0,0,51,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:36 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 051@16KT | Peak Gust 1hr: 23KT @ 09:12Z | Vis: N/A | SLP: 1017.9mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:36 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 051@16KT | Peak Gust 1hr: 22KT @ 09:18Z | Vis: N/A | SLP: 1017.9mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "44"
   Color: 255 255 255
@@ -13634,7 +13726,7 @@ Object: 45.09589,-87.58994
   Color: 255 255 255
   Icon: 0,0,49,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:42 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 049@15KT | Peak Gust 1hr: 23KT @ 09:12Z | Vis: N/A | SLP: 1017.9mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:42 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 049@15KT | Peak Gust 1hr: 22KT @ 09:18Z | Vis: N/A | SLP: 1017.9mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "44"
   Color: 255 255 255
@@ -13646,7 +13738,7 @@ Object: 45.09589,-87.58994
   Color: 255 255 255
   Icon: 0,0,52,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:48 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 052@16KT | Peak Gust 1hr: 23KT @ 09:12Z | Vis: N/A | SLP: 1017.6mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:48 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 052@16KT | Peak Gust 1hr: 22KT @ 09:18Z | Vis: N/A | SLP: 1017.6mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "44"
   Color: 255 255 255
@@ -13658,7 +13750,7 @@ Object: 45.09589,-87.58994
   Color: 255 255 255
   Icon: 0,0,55,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:54 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 43F | Dewpt: MF | RH: M | Wind: 055@13KT | Peak Gust 1hr: 23KT @ 09:12Z | Vis: N/A | SLP: 1017.6mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:54 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 43F | Dewpt: MF | RH: M | Wind: 055@13KT | Peak Gust 1hr: 22KT @ 09:18Z | Vis: N/A | SLP: 1017.6mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "43"
   Color: 255 255 255
@@ -13670,7 +13762,7 @@ Object: 45.09589,-87.58994
   Color: 255 255 255
   Icon: 0,0,53,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 10:00 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 053@16KT | Peak Gust 1hr: 23KT @ 09:12Z | Vis: N/A | SLP: 1017.3mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 10:00 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 053@16KT | Peak Gust 1hr: 22KT @ 09:18Z | Vis: N/A | SLP: 1017.3mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "44"
   Color: 255 255 255
@@ -13682,7 +13774,7 @@ Object: 45.09589,-87.58994
   Color: 255 255 255
   Icon: 0,0,54,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 10:06 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 054@16KT | Peak Gust 1hr: 23KT @ 09:12Z | Vis: N/A | SLP: 1017.3mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 10:06 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 054@16KT | Peak Gust 1hr: 22KT @ 09:18Z | Vis: N/A | SLP: 1017.3mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "44"
   Color: 255 255 255
@@ -13694,7 +13786,7 @@ Object: 45.09589,-87.58994
   Color: 255 255 255
   Icon: 0,0,58,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 10:12 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 43F | Dewpt: MF | RH: M | Wind: 058@16KT | Peak Gust 1hr: 23KT @ 09:12Z | Vis: N/A | SLP: 1016.9mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 10:12 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 43F | Dewpt: MF | RH: M | Wind: 058@16KT | Peak Gust 1hr: 22KT @ 09:18Z | Vis: N/A | SLP: 1016.9mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "43"
   Color: 255 255 255
@@ -13818,7 +13910,7 @@ Object: 45.09589,-87.58994
   Color: 255 255 255
   Icon: 0,0,79,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 079@16KT | Peak Gust 1hr: 22KT @ 10:36Z | Vis: N/A | SLP: 1016.6mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 079@16KT | Peak Gust 1hr: 22KT @ 10:36Z | Vis: N/A | SLP: 1016.6mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "44"
   Color: 255 255 255
@@ -13830,7 +13922,7 @@ Object: 45.09589,-87.58994
   Color: 255 255 255
   Icon: 0,0,75,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:18 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 075@16G20KT | Peak Gust 1hr: 22KT @ 10:36Z | Vis: N/A | SLP: 1016.3mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:18 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 075@16G20KT | Peak Gust 1hr: 22KT @ 10:36Z | Vis: N/A | SLP: 1016.3mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "44"
   Color: 255 255 255
@@ -13844,7 +13936,7 @@ Object: 45.09589,-87.58994
   Color: 255 255 255
   Icon: 0,0,78,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:24 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 078@16KT | Peak Gust 1hr: 22KT @ 10:36Z | Vis: N/A | SLP: 1016.3mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:24 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 078@16KT | Peak Gust 1hr: 22KT @ 10:36Z | Vis: N/A | SLP: 1016.3mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "44"
   Color: 255 255 255
@@ -13856,7 +13948,7 @@ Object: 45.09589,-87.58994
   Color: 255 255 255
   Icon: 0,0,79,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:30 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 079@17KT | Peak Gust 1hr: 22KT @ 10:36Z | Vis: N/A | SLP: 1016.3mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:30 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 079@17KT | Peak Gust 1hr: 22KT @ 10:36Z | Vis: N/A | SLP: 1016.3mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "44"
   Color: 255 255 255
@@ -13868,7 +13960,7 @@ Object: 45.09589,-87.58994
   Color: 255 255 255
   Icon: 0,0,84,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:36 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 084@17KT | Peak Gust 1hr: 22KT @ 10:36Z | Vis: N/A | SLP: 1015.9mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:36 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 084@17KT | Peak Gust 1hr: 22KT @ 10:36Z | Vis: N/A | SLP: 1015.9mb | Pres Tend: -2.4mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "44"
   Color: 255 255 255
@@ -13880,7 +13972,7 @@ Object: 45.09589,-87.58994
   Color: 255 255 255
   Icon: 0,0,83,1,6,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:42 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 083@19G23KT | Peak Gust 1hr: 23KT @ 11:42Z | Vis: N/A | SLP: 1015.6mb | Pres Tend: -2.4mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:42 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 083@19G23KT | Peak Gust 1hr: 23KT @ 11:42Z | Vis: N/A | SLP: 1015.6mb | Pres Tend: -2.7mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "44"
   Color: 255 255 255
@@ -13894,7 +13986,7 @@ Object: 45.09589,-87.58994
   Color: 255 255 255
   Icon: 0,0,86,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:48 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 086@17G22KT | Peak Gust 1hr: 23KT @ 11:42Z | Vis: N/A | SLP: 1015.6mb | Pres Tend: -2.4mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:48 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 086@17G22KT | Peak Gust 1hr: 23KT @ 11:42Z | Vis: N/A | SLP: 1015.6mb | Pres Tend: -2.7mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "44"
   Color: 255 255 255
@@ -13908,7 +14000,7 @@ Object: 45.09589,-87.58994
   Color: 255 255 255
   Icon: 0,0,84,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:54 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 084@16G22KT | Peak Gust 1hr: 23KT @ 11:42Z | Vis: N/A | SLP: 1015.6mb | Pres Tend: -2.4mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:54 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 084@16G22KT | Peak Gust 1hr: 23KT @ 11:42Z | Vis: N/A | SLP: 1015.6mb | Pres Tend: -2.7mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "44"
   Color: 255 255 255
@@ -13922,7 +14014,7 @@ Object: 45.09589,-87.58994
   Color: 255 255 255
   Icon: 0,0,85,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:00 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 085@16G20KT | Peak Gust 1hr: 23KT @ 11:42Z | Vis: N/A | SLP: 1015.6mb | Pres Tend: -2.4mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:00 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 085@16G20KT | Peak Gust 1hr: 23KT @ 11:42Z | Vis: N/A | SLP: 1015.6mb | Pres Tend: -2.7mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "44"
   Color: 255 255 255
@@ -13936,7 +14028,7 @@ Object: 45.09589,-87.58994
   Color: 255 255 255
   Icon: 0,0,86,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:06 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 086@15G19KT | Peak Gust 1hr: 23KT @ 11:42Z | Vis: N/A | SLP: 1015.6mb | Pres Tend: -2.4mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:06 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 086@15G19KT | Peak Gust 1hr: 23KT @ 11:42Z | Vis: N/A | SLP: 1015.6mb | Pres Tend: -2.7mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "44"
   Color: 255 255 255
@@ -13950,7 +14042,7 @@ Object: 45.09589,-87.58994
   Color: 255 255 255
   Icon: 0,0,86,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:12 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 086@17KT | Peak Gust 1hr: 23KT @ 11:42Z | Vis: N/A | SLP: 1015.2mb | Pres Tend: -2.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:12 UTC | Station: MNMM4 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 086@17KT | Peak Gust 1hr: 23KT @ 11:42Z | Vis: N/A | SLP: 1015.2mb | Pres Tend: -3.0mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "44"
   Color: 255 255 255
@@ -14017,7 +14109,7 @@ Object: 45.09589,-87.58994
   Text: 16, 12, 1, "152"
 End:
 
-TimeRange: 2026-12-04T12:43:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:43:00Z 2026-12-04T16:15:15Z
 Object: 45.09589,-87.58994
   Color: 255 255 255
   Icon: 0,0,81,1,4,1.0, ""
@@ -14034,7 +14126,7 @@ Object: 43.84620,-82.64311
   Color: 255 255 255
   Icon: 0,0,111,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:18 UTC | Station: HRBM4 | Type: NOS-WLON | Temp: 47F | Dewpt: MF | RH: M | Wind: 111@11KT | Peak Gust 1hr: 13KT @ 09:12Z | Vis: N/A | SLP: 1021.0mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:18 UTC | Station: HRBM4 | Type: NOS-WLON | Temp: 47F | Dewpt: MF | RH: M | Wind: 111@11KT | Peak Gust 1hr: 13KT @ 09:18Z | Vis: N/A | SLP: 1021.0mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "47"
   Color: 255 255 255
@@ -14270,7 +14362,7 @@ Object: 43.84620,-82.64311
   Color: 255 255 255
   Icon: 0,0,126,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: HRBM4 | Type: NOS-WLON | Temp: 47F | Dewpt: MF | RH: M | Wind: 126@10KT | Peak Gust 1hr: 16KT @ 10:18Z | Vis: N/A | SLP: 1020.3mb | Pres Tend: -0.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: HRBM4 | Type: NOS-WLON | Temp: 47F | Dewpt: MF | RH: M | Wind: 126@10KT | Peak Gust 1hr: 16KT @ 10:18Z | Vis: N/A | SLP: 1020.3mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "47"
   Color: 255 255 255
@@ -14459,7 +14551,7 @@ Object: 43.84620,-82.64311
   Text: 16, 12, 1, "196"
 End:
 
-TimeRange: 2026-12-04T12:43:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:43:00Z 2026-12-04T16:15:15Z
 Object: 43.84620,-82.64311
   Color: 255 255 255
   Icon: 0,0,155,1,4,1.0, ""
@@ -14714,7 +14806,7 @@ Object: 43.00700,-82.42250
   Color: 255 255 255
   Icon: 0,0,138,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: FTGM4 | Type: NOS-WLON | Temp: 46F | Dewpt: MF | RH: M | Wind: 138@9KT | Peak Gust 1hr: 13KT @ 10:48Z | Vis: N/A | SLP: 1020.7mb | Pres Tend: -0.3mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: FTGM4 | Type: NOS-WLON | Temp: 46F | Dewpt: MF | RH: M | Wind: 138@9KT | Peak Gust 1hr: 13KT @ 10:48Z | Vis: N/A | SLP: 1020.7mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "46"
   Color: 255 255 255
@@ -14726,7 +14818,7 @@ Object: 43.00700,-82.42250
   Color: 255 255 255
   Icon: 0,0,153,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:18 UTC | Station: FTGM4 | Type: NOS-WLON | Temp: 46F | Dewpt: MF | RH: M | Wind: 153@8KT | Peak Gust 1hr: 13KT @ 10:48Z | Vis: N/A | SLP: 1020.7mb | Pres Tend: -0.3mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:18 UTC | Station: FTGM4 | Type: NOS-WLON | Temp: 46F | Dewpt: MF | RH: M | Wind: 153@8KT | Peak Gust 1hr: 13KT @ 10:48Z | Vis: N/A | SLP: 1020.7mb | Pres Tend: +0.0mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "46"
   Color: 255 255 255
@@ -14738,7 +14830,7 @@ Object: 43.00700,-82.42250
   Color: 255 255 255
   Icon: 0,0,146,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:24 UTC | Station: FTGM4 | Type: NOS-WLON | Temp: 46F | Dewpt: MF | RH: M | Wind: 146@8KT | Peak Gust 1hr: 13KT @ 10:48Z | Vis: N/A | SLP: 1020.7mb | Pres Tend: -0.3mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:24 UTC | Station: FTGM4 | Type: NOS-WLON | Temp: 46F | Dewpt: MF | RH: M | Wind: 146@8KT | Peak Gust 1hr: 13KT @ 10:48Z | Vis: N/A | SLP: 1020.7mb | Pres Tend: +0.0mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "46"
   Color: 255 255 255
@@ -14750,7 +14842,7 @@ Object: 43.00700,-82.42250
   Color: 255 255 255
   Icon: 0,0,155,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:30 UTC | Station: FTGM4 | Type: NOS-WLON | Temp: 46F | Dewpt: MF | RH: M | Wind: 155@9G13KT | Peak Gust 1hr: 13KT @ 10:48Z | Vis: N/A | SLP: 1020.7mb | Pres Tend: -0.3mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:30 UTC | Station: FTGM4 | Type: NOS-WLON | Temp: 46F | Dewpt: MF | RH: M | Wind: 155@9G13KT | Peak Gust 1hr: 13KT @ 10:48Z | Vis: N/A | SLP: 1020.7mb | Pres Tend: +0.0mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "46"
   Color: 255 255 255
@@ -14764,7 +14856,7 @@ Object: 43.00700,-82.42250
   Color: 255 255 255
   Icon: 0,0,147,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:36 UTC | Station: FTGM4 | Type: NOS-WLON | Temp: 46F | Dewpt: MF | RH: M | Wind: 147@10G16KT | Peak Gust 1hr: 16KT @ 11:36Z | Vis: N/A | SLP: 1020.7mb | Pres Tend: -0.3mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:36 UTC | Station: FTGM4 | Type: NOS-WLON | Temp: 46F | Dewpt: MF | RH: M | Wind: 147@10G16KT | Peak Gust 1hr: 16KT @ 11:36Z | Vis: N/A | SLP: 1020.7mb | Pres Tend: +0.0mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "46"
   Color: 255 255 255
@@ -14778,7 +14870,7 @@ Object: 43.00700,-82.42250
   Color: 255 255 255
   Icon: 0,0,151,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:42 UTC | Station: FTGM4 | Type: NOS-WLON | Temp: 46F | Dewpt: MF | RH: M | Wind: 151@9G13KT | Peak Gust 1hr: 16KT @ 11:36Z | Vis: N/A | SLP: 1020.7mb | Pres Tend: -0.3mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:42 UTC | Station: FTGM4 | Type: NOS-WLON | Temp: 46F | Dewpt: MF | RH: M | Wind: 151@9G13KT | Peak Gust 1hr: 16KT @ 11:36Z | Vis: N/A | SLP: 1020.7mb | Pres Tend: +0.0mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "46"
   Color: 255 255 255
@@ -14792,7 +14884,7 @@ Object: 43.00700,-82.42250
   Color: 255 255 255
   Icon: 0,0,152,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:48 UTC | Station: FTGM4 | Type: NOS-WLON | Temp: 46F | Dewpt: MF | RH: M | Wind: 152@7G11KT | Peak Gust 1hr: 16KT @ 11:36Z | Vis: N/A | SLP: 1020.7mb | Pres Tend: -0.3mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:48 UTC | Station: FTGM4 | Type: NOS-WLON | Temp: 46F | Dewpt: MF | RH: M | Wind: 152@7G11KT | Peak Gust 1hr: 16KT @ 11:36Z | Vis: N/A | SLP: 1020.7mb | Pres Tend: +0.0mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "46"
   Color: 255 255 255
@@ -14806,7 +14898,7 @@ Object: 43.00700,-82.42250
   Color: 255 255 255
   Icon: 0,0,146,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:54 UTC | Station: FTGM4 | Type: NOS-WLON | Temp: 46F | Dewpt: MF | RH: M | Wind: 146@9KT | Peak Gust 1hr: 16KT @ 11:36Z | Vis: N/A | SLP: 1020.3mb | Pres Tend: -0.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:54 UTC | Station: FTGM4 | Type: NOS-WLON | Temp: 46F | Dewpt: MF | RH: M | Wind: 146@9KT | Peak Gust 1hr: 16KT @ 11:36Z | Vis: N/A | SLP: 1020.3mb | Pres Tend: -0.3mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "46"
   Color: 255 255 255
@@ -14818,7 +14910,7 @@ Object: 43.00700,-82.42250
   Color: 255 255 255
   Icon: 0,0,142,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:00 UTC | Station: FTGM4 | Type: NOS-WLON | Temp: 46F | Dewpt: MF | RH: M | Wind: 142@10KT | Peak Gust 1hr: 16KT @ 11:36Z | Vis: N/A | SLP: 1020.3mb | Pres Tend: -0.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:00 UTC | Station: FTGM4 | Type: NOS-WLON | Temp: 46F | Dewpt: MF | RH: M | Wind: 142@10KT | Peak Gust 1hr: 16KT @ 11:36Z | Vis: N/A | SLP: 1020.3mb | Pres Tend: -0.3mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "46"
   Color: 255 255 255
@@ -14830,7 +14922,7 @@ Object: 43.00700,-82.42250
   Color: 255 255 255
   Icon: 0,0,138,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:06 UTC | Station: FTGM4 | Type: NOS-WLON | Temp: 46F | Dewpt: MF | RH: M | Wind: 138@9KT | Peak Gust 1hr: 16KT @ 11:36Z | Vis: N/A | SLP: 1020.3mb | Pres Tend: -0.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:06 UTC | Station: FTGM4 | Type: NOS-WLON | Temp: 46F | Dewpt: MF | RH: M | Wind: 138@9KT | Peak Gust 1hr: 16KT @ 11:36Z | Vis: N/A | SLP: 1020.3mb | Pres Tend: -0.3mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "46"
   Color: 255 255 255
@@ -14842,7 +14934,7 @@ Object: 43.00700,-82.42250
   Color: 255 255 255
   Icon: 0,0,137,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:12 UTC | Station: FTGM4 | Type: NOS-WLON | Temp: 46F | Dewpt: MF | RH: M | Wind: 137@8G14KT | Peak Gust 1hr: 16KT @ 11:36Z | Vis: N/A | SLP: 1020.3mb | Pres Tend: -0.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:12 UTC | Station: FTGM4 | Type: NOS-WLON | Temp: 46F | Dewpt: MF | RH: M | Wind: 137@8G14KT | Peak Gust 1hr: 16KT @ 11:36Z | Vis: N/A | SLP: 1020.3mb | Pres Tend: -0.3mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "46"
   Color: 255 255 255
@@ -14903,7 +14995,7 @@ Object: 43.00700,-82.42250
   Text: 0, -20, 1, "G16"
 End:
 
-TimeRange: 2026-12-04T12:37:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:37:00Z 2026-12-04T16:15:15Z
 Object: 43.00700,-82.42250
   Color: 255 255 255
   Icon: 0,0,145,1,4,1.0, ""
@@ -15168,7 +15260,7 @@ Object: 45.77780,-84.72533
   Color: 255 255 255
   Icon: 0,0,110,1,7,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: MACM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 110@25G30KT | Peak Gust 1hr: 30KT @ 11:12Z | Vis: N/A | SLP: 1020.3mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: MACM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 110@25G30KT | Peak Gust 1hr: 30KT @ 11:12Z | Vis: N/A | SLP: 1020.3mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 200 0
   Text: -16, 12, 1, "42"
   Color: 255 255 255
@@ -15182,7 +15274,7 @@ Object: 45.77780,-84.72533
   Color: 255 255 255
   Icon: 0,0,113,1,7,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:18 UTC | Station: MACM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 113@26KT | Peak Gust 1hr: 30KT @ 11:12Z | Vis: N/A | SLP: 1020.0mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:18 UTC | Station: MACM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 113@26KT | Peak Gust 1hr: 30KT @ 11:12Z | Vis: N/A | SLP: 1020.0mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "42"
   Color: 255 255 255
@@ -15194,7 +15286,7 @@ Object: 45.77780,-84.72533
   Color: 255 255 255
   Icon: 0,0,110,1,7,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:24 UTC | Station: MACM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 110@27KT | Peak Gust 1hr: 30KT @ 11:24Z | Vis: N/A | SLP: 1020.0mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:24 UTC | Station: MACM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 110@27KT | Peak Gust 1hr: 30KT @ 11:24Z | Vis: N/A | SLP: 1020.0mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
   Color: 255 200 0
   Text: -16, 12, 1, "42"
   Color: 255 255 255
@@ -15206,7 +15298,7 @@ Object: 45.77780,-84.72533
   Color: 255 255 255
   Icon: 0,0,105,1,7,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:30 UTC | Station: MACM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 105@25G30KT | Peak Gust 1hr: 30KT @ 11:24Z | Vis: N/A | SLP: 1019.6mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:30 UTC | Station: MACM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 105@25G30KT | Peak Gust 1hr: 30KT @ 11:24Z | Vis: N/A | SLP: 1019.6mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
   Color: 255 200 0
   Text: -16, 12, 1, "42"
   Color: 255 255 255
@@ -15220,7 +15312,7 @@ Object: 45.77780,-84.72533
   Color: 255 255 255
   Icon: 0,0,111,1,8,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:36 UTC | Station: MACM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 111@28G33KT | Peak Gust 1hr: 33KT @ 11:36Z | Vis: N/A | SLP: 1019.6mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:36 UTC | Station: MACM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 111@28G33KT | Peak Gust 1hr: 33KT @ 11:36Z | Vis: N/A | SLP: 1019.6mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
   Color: 255 200 0
   Text: -16, 12, 1, "42"
   Color: 255 255 255
@@ -15234,7 +15326,7 @@ Object: 45.77780,-84.72533
   Color: 255 255 255
   Icon: 0,0,112,1,7,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:42 UTC | Station: MACM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 112@26G32KT | Peak Gust 1hr: 33KT @ 11:36Z | Vis: N/A | SLP: 1019.6mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:42 UTC | Station: MACM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 112@26G32KT | Peak Gust 1hr: 33KT @ 11:36Z | Vis: N/A | SLP: 1019.6mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
   Color: 255 200 0
   Text: -16, 12, 1, "42"
   Color: 255 255 255
@@ -15248,7 +15340,7 @@ Object: 45.77780,-84.72533
   Color: 255 255 255
   Icon: 0,0,115,1,7,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:48 UTC | Station: MACM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 115@27G31KT | Peak Gust 1hr: 33KT @ 11:36Z | Vis: N/A | SLP: 1020.0mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:48 UTC | Station: MACM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 115@27G31KT | Peak Gust 1hr: 33KT @ 11:36Z | Vis: N/A | SLP: 1020.0mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
   Color: 255 200 0
   Text: -16, 12, 1, "42"
   Color: 255 255 255
@@ -15262,7 +15354,7 @@ Object: 45.77780,-84.72533
   Color: 255 255 255
   Icon: 0,0,110,1,7,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:54 UTC | Station: MACM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 110@24G29KT | Peak Gust 1hr: 33KT @ 11:36Z | Vis: N/A | SLP: 1019.6mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:54 UTC | Station: MACM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 110@24G29KT | Peak Gust 1hr: 33KT @ 11:36Z | Vis: N/A | SLP: 1019.6mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "42"
   Color: 255 255 255
@@ -15276,7 +15368,7 @@ Object: 45.77780,-84.72533
   Color: 255 255 255
   Icon: 0,0,113,1,7,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:00 UTC | Station: MACM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 113@27G31KT | Peak Gust 1hr: 33KT @ 11:36Z | Vis: N/A | SLP: 1020.0mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:00 UTC | Station: MACM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 113@27G31KT | Peak Gust 1hr: 33KT @ 11:36Z | Vis: N/A | SLP: 1020.0mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
   Color: 255 200 0
   Text: -16, 12, 1, "42"
   Color: 255 255 255
@@ -15290,7 +15382,7 @@ Object: 45.77780,-84.72533
   Color: 255 255 255
   Icon: 0,0,118,1,7,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:06 UTC | Station: MACM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 118@25G30KT | Peak Gust 1hr: 33KT @ 11:36Z | Vis: N/A | SLP: 1020.0mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:06 UTC | Station: MACM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 118@25G30KT | Peak Gust 1hr: 33KT @ 11:36Z | Vis: N/A | SLP: 1020.0mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
   Color: 255 200 0
   Text: -16, 12, 1, "42"
   Color: 255 255 255
@@ -15304,7 +15396,7 @@ Object: 45.77780,-84.72533
   Color: 255 255 255
   Icon: 0,0,113,1,7,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:12 UTC | Station: MACM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 113@27G31KT | Peak Gust 1hr: 33KT @ 11:36Z | Vis: N/A | SLP: 1020.0mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:12 UTC | Station: MACM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 113@27G31KT | Peak Gust 1hr: 33KT @ 11:36Z | Vis: N/A | SLP: 1020.0mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
   Color: 255 200 0
   Text: -16, 12, 1, "42"
   Color: 255 255 255
@@ -15393,7 +15485,7 @@ Object: 45.77780,-84.72533
   Text: 0, -20, 1, "G28"
 End:
 
-TimeRange: 2026-12-04T12:55:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:55:00Z 2026-12-04T16:15:15Z
 Object: 45.77780,-84.72533
   Color: 255 255 255
   Icon: 0,0,115,1,6,1.0, ""
@@ -15412,7 +15504,7 @@ Object: 46.54558,-87.37908
   Color: 255 255 255
   Icon: 0,0,145,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:18 UTC | Station: MCGM4 | Type: NOS-WLON | Temp: 36F | Dewpt: MF | RH: M | Wind: 145@10KT | Peak Gust 1hr: 13KT @ 09:12Z | Vis: N/A | SLP: 1020.3mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:18 UTC | Station: MCGM4 | Type: NOS-WLON | Temp: 36F | Dewpt: MF | RH: M | Wind: 145@10KT | Peak Gust 1hr: 13KT @ 09:18Z | Vis: N/A | SLP: 1020.3mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "36"
   Color: 255 255 255
@@ -15424,7 +15516,7 @@ Object: 46.54558,-87.37908
   Color: 255 255 255
   Icon: 0,0,156,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:24 UTC | Station: MCGM4 | Type: NOS-WLON | Temp: 36F | Dewpt: MF | RH: M | Wind: 156@7G12KT | Peak Gust 1hr: 13KT @ 09:12Z | Vis: N/A | SLP: 1020.3mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:24 UTC | Station: MCGM4 | Type: NOS-WLON | Temp: 36F | Dewpt: MF | RH: M | Wind: 156@7G12KT | Peak Gust 1hr: 13KT @ 09:18Z | Vis: N/A | SLP: 1020.3mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "36"
   Color: 255 255 255
@@ -15438,7 +15530,7 @@ Object: 46.54558,-87.37908
   Color: 255 255 255
   Icon: 0,0,142,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:30 UTC | Station: MCGM4 | Type: NOS-WLON | Temp: 36F | Dewpt: MF | RH: M | Wind: 142@10KT | Peak Gust 1hr: 13KT @ 09:12Z | Vis: N/A | SLP: 1020.0mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:30 UTC | Station: MCGM4 | Type: NOS-WLON | Temp: 36F | Dewpt: MF | RH: M | Wind: 142@10KT | Peak Gust 1hr: 13KT @ 09:18Z | Vis: N/A | SLP: 1020.0mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "36"
   Color: 255 255 255
@@ -15450,7 +15542,7 @@ Object: 46.54558,-87.37908
   Color: 255 255 255
   Icon: 0,0,145,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:36 UTC | Station: MCGM4 | Type: NOS-WLON | Temp: 36F | Dewpt: MF | RH: M | Wind: 145@10KT | Peak Gust 1hr: 13KT @ 09:12Z | Vis: N/A | SLP: 1019.6mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:36 UTC | Station: MCGM4 | Type: NOS-WLON | Temp: 36F | Dewpt: MF | RH: M | Wind: 145@10KT | Peak Gust 1hr: 13KT @ 09:18Z | Vis: N/A | SLP: 1019.6mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "36"
   Color: 255 255 255
@@ -15462,7 +15554,7 @@ Object: 46.54558,-87.37908
   Color: 255 255 255
   Icon: 0,0,151,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:42 UTC | Station: MCGM4 | Type: NOS-WLON | Temp: 36F | Dewpt: MF | RH: M | Wind: 151@8KT | Peak Gust 1hr: 13KT @ 09:12Z | Vis: N/A | SLP: 1019.6mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:42 UTC | Station: MCGM4 | Type: NOS-WLON | Temp: 36F | Dewpt: MF | RH: M | Wind: 151@8KT | Peak Gust 1hr: 13KT @ 09:18Z | Vis: N/A | SLP: 1019.6mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "36"
   Color: 255 255 255
@@ -15658,7 +15750,7 @@ Object: 46.54558,-87.37908
   Color: 255 255 255
   Icon: 0,0,132,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: MCGM4 | Type: NOS-WLON | Temp: 36F | Dewpt: MF | RH: M | Wind: 132@10G14KT | Peak Gust 1hr: 16KT @ 10:30Z | Vis: N/A | SLP: 1017.9mb | Pres Tend: -2.4mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: MCGM4 | Type: NOS-WLON | Temp: 36F | Dewpt: MF | RH: M | Wind: 132@10G14KT | Peak Gust 1hr: 16KT @ 10:30Z | Vis: N/A | SLP: 1017.9mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "36"
   Color: 255 255 255
@@ -15849,7 +15941,7 @@ Object: 46.54558,-87.37908
   Text: 16, 12, 1, "173"
 End:
 
-TimeRange: 2026-12-04T12:37:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:37:00Z 2026-12-04T16:15:15Z
 Object: 46.54558,-87.37908
   Color: 255 255 255
   Icon: 0,0,168,1,3,1.0, ""
@@ -16106,7 +16198,7 @@ Object: 46.28469,-84.20981
   Color: 255 255 255
   Icon: 0,0,94,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: WNEM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 094@6G10KT | Peak Gust 1hr: 10KT @ 10:12Z | Vis: N/A | SLP: 1022.4mb | Pres Tend: -1.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: WNEM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 094@6G10KT | Peak Gust 1hr: 10KT @ 10:12Z | Vis: N/A | SLP: 1022.4mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "34"
   Color: 255 255 255
@@ -16120,7 +16212,7 @@ Object: 46.28469,-84.20981
   Color: 255 255 255
   Icon: 0,0,119,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:18 UTC | Station: WNEM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 119@4KT | Peak Gust 1hr: 10KT @ 10:18Z | Vis: N/A | SLP: 1022.4mb | Pres Tend: -1.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:18 UTC | Station: WNEM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 119@4KT | Peak Gust 1hr: 10KT @ 10:18Z | Vis: N/A | SLP: 1022.4mb | Pres Tend: -0.7mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "34"
   Color: 255 255 255
@@ -16132,7 +16224,7 @@ Object: 46.28469,-84.20981
   Color: 255 255 255
   Icon: 0,0,127,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:24 UTC | Station: WNEM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 127@4KT | Peak Gust 1hr: 10KT @ 10:36Z | Vis: N/A | SLP: 1022.4mb | Pres Tend: -1.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:24 UTC | Station: WNEM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 127@4KT | Peak Gust 1hr: 10KT @ 10:36Z | Vis: N/A | SLP: 1022.4mb | Pres Tend: -0.7mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "34"
   Color: 255 255 255
@@ -16144,7 +16236,7 @@ Object: 46.28469,-84.20981
   Color: 255 255 255
   Icon: 0,0,112,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:30 UTC | Station: WNEM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 112@5KT | Peak Gust 1hr: 10KT @ 10:36Z | Vis: N/A | SLP: 1022.4mb | Pres Tend: -1.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:30 UTC | Station: WNEM4 | Type: NOS-WLON | Temp: 34F | Dewpt: MF | RH: M | Wind: 112@5KT | Peak Gust 1hr: 10KT @ 10:36Z | Vis: N/A | SLP: 1022.4mb | Pres Tend: -0.7mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "34"
   Color: 255 255 255
@@ -16156,7 +16248,7 @@ Object: 46.28469,-84.20981
   Color: 255 255 255
   Icon: 0,0,103,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:36 UTC | Station: WNEM4 | Type: NOS-WLON | Temp: 35F | Dewpt: MF | RH: M | Wind: 103@5KT | Peak Gust 1hr: 10KT @ 10:36Z | Vis: N/A | SLP: 1022.4mb | Pres Tend: -1.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:36 UTC | Station: WNEM4 | Type: NOS-WLON | Temp: 35F | Dewpt: MF | RH: M | Wind: 103@5KT | Peak Gust 1hr: 10KT @ 10:36Z | Vis: N/A | SLP: 1022.4mb | Pres Tend: -0.7mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "35"
   Color: 255 255 255
@@ -16168,7 +16260,7 @@ Object: 46.28469,-84.20981
   Color: 255 255 255
   Icon: 0,0,101,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:42 UTC | Station: WNEM4 | Type: NOS-WLON | Temp: 35F | Dewpt: MF | RH: M | Wind: 101@4KT | Peak Gust 1hr: 10KT @ 10:42Z | Vis: N/A | SLP: 1022.0mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:42 UTC | Station: WNEM4 | Type: NOS-WLON | Temp: 35F | Dewpt: MF | RH: M | Wind: 101@4KT | Peak Gust 1hr: 10KT @ 10:42Z | Vis: N/A | SLP: 1022.0mb | Pres Tend: -1.0mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "35"
   Color: 255 255 255
@@ -16180,7 +16272,7 @@ Object: 46.28469,-84.20981
   Color: 255 255 255
   Icon: 0,0,103,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:48 UTC | Station: WNEM4 | Type: NOS-WLON | Temp: 35F | Dewpt: MF | RH: M | Wind: 103@5KT | Peak Gust 1hr: 10KT @ 11:00Z | Vis: N/A | SLP: 1021.7mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:48 UTC | Station: WNEM4 | Type: NOS-WLON | Temp: 35F | Dewpt: MF | RH: M | Wind: 103@5KT | Peak Gust 1hr: 10KT @ 11:00Z | Vis: N/A | SLP: 1021.7mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "35"
   Color: 255 255 255
@@ -16192,7 +16284,7 @@ Object: 46.28469,-84.20981
   Color: 255 255 255
   Icon: 0,0,96,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:54 UTC | Station: WNEM4 | Type: NOS-WLON | Temp: 35F | Dewpt: MF | RH: M | Wind: 096@7G12KT | Peak Gust 1hr: 12KT @ 11:54Z | Vis: N/A | SLP: 1021.7mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:54 UTC | Station: WNEM4 | Type: NOS-WLON | Temp: 35F | Dewpt: MF | RH: M | Wind: 096@7G12KT | Peak Gust 1hr: 12KT @ 11:54Z | Vis: N/A | SLP: 1021.7mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "35"
   Color: 255 255 255
@@ -16206,7 +16298,7 @@ Object: 46.28469,-84.20981
   Color: 255 255 255
   Icon: 0,0,107,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:00 UTC | Station: WNEM4 | Type: NOS-WLON | Temp: 35F | Dewpt: MF | RH: M | Wind: 107@5G10KT | Peak Gust 1hr: 12KT @ 11:54Z | Vis: N/A | SLP: 1021.7mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:00 UTC | Station: WNEM4 | Type: NOS-WLON | Temp: 35F | Dewpt: MF | RH: M | Wind: 107@5G10KT | Peak Gust 1hr: 12KT @ 11:54Z | Vis: N/A | SLP: 1021.7mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "35"
   Color: 255 255 255
@@ -16220,7 +16312,7 @@ Object: 46.28469,-84.20981
   Color: 255 255 255
   Icon: 0,0,100,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:06 UTC | Station: WNEM4 | Type: NOS-WLON | Temp: 35F | Dewpt: MF | RH: M | Wind: 100@6KT | Peak Gust 1hr: 12KT @ 11:54Z | Vis: N/A | SLP: 1021.7mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:06 UTC | Station: WNEM4 | Type: NOS-WLON | Temp: 35F | Dewpt: MF | RH: M | Wind: 100@6KT | Peak Gust 1hr: 12KT @ 11:54Z | Vis: N/A | SLP: 1021.7mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "35"
   Color: 255 255 255
@@ -16232,7 +16324,7 @@ Object: 46.28469,-84.20981
   Color: 255 255 255
   Icon: 0,0,94,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:12 UTC | Station: WNEM4 | Type: NOS-WLON | Temp: 35F | Dewpt: MF | RH: M | Wind: 094@4G10KT | Peak Gust 1hr: 12KT @ 11:54Z | Vis: N/A | SLP: 1021.7mb | Pres Tend: -1.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:12 UTC | Station: WNEM4 | Type: NOS-WLON | Temp: 35F | Dewpt: MF | RH: M | Wind: 094@4G10KT | Peak Gust 1hr: 12KT @ 11:54Z | Vis: N/A | SLP: 1021.7mb | Pres Tend: -1.4mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "35"
   Color: 255 255 255
@@ -16323,7 +16415,7 @@ Object: 46.28469,-84.20981
   Text: 16, 12, 1, "217"
 End:
 
-TimeRange: 2026-12-04T12:55:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:55:00Z 2026-12-04T16:15:15Z
 Object: 46.28469,-84.20981
   Color: 255 255 255
   Icon: 0,0,111,1,3,1.0, ""
@@ -16528,7 +16620,7 @@ End:
 TimeRange: 2026-12-04T11:07:00Z 2026-12-04T11:18:00Z
 Object: 42.97380,-82.42040
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: MBRM4 | Type: NOS-WLON | Temp: 46F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1021.0mb | Pres Tend: -0.3mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: MBRM4 | Type: NOS-WLON | Temp: 46F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1021.0mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "46"
   Color: 255 255 255
@@ -16675,7 +16767,7 @@ Object: 42.97380,-82.42040
   Text: 16, 12, 1, "207"
 End:
 
-TimeRange: 2026-12-04T12:37:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:37:00Z 2026-12-04T16:15:15Z
 Object: 42.97380,-82.42040
   Color: 255 255 255
   Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:42 UTC | Station: MBRM4 | Type: NOS-WLON | Temp: 47F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1020.7mb | Pres Tend: +0.3mb/3hr | Waves: N/A"
@@ -16690,7 +16782,7 @@ Object: 45.06300,-83.42860
   Color: 255 255 255
   Icon: 0,0,119,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:18 UTC | Station: LPNM4 | Type: NOS-WLON | Temp: 43F | Dewpt: MF | RH: M | Wind: 119@9KT | Peak Gust 1hr: 13KT @ 09:12Z | Vis: N/A | SLP: 1022.4mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:18 UTC | Station: LPNM4 | Type: NOS-WLON | Temp: 43F | Dewpt: MF | RH: M | Wind: 119@9KT | Peak Gust 1hr: 12KT @ 09:18Z | Vis: N/A | SLP: 1022.4mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "43"
   Color: 255 255 255
@@ -16702,7 +16794,7 @@ Object: 45.06300,-83.42860
   Color: 255 255 255
   Icon: 0,0,117,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:24 UTC | Station: LPNM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 117@8KT | Peak Gust 1hr: 13KT @ 09:12Z | Vis: N/A | SLP: 1022.4mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:24 UTC | Station: LPNM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 117@8KT | Peak Gust 1hr: 12KT @ 09:18Z | Vis: N/A | SLP: 1022.4mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "42"
   Color: 255 255 255
@@ -16714,7 +16806,7 @@ Object: 45.06300,-83.42860
   Color: 255 255 255
   Icon: 0,0,114,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:30 UTC | Station: LPNM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 114@8KT | Peak Gust 1hr: 13KT @ 09:12Z | Vis: N/A | SLP: 1022.4mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:30 UTC | Station: LPNM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 114@8KT | Peak Gust 1hr: 12KT @ 09:18Z | Vis: N/A | SLP: 1022.4mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "42"
   Color: 255 255 255
@@ -16726,7 +16818,7 @@ Object: 45.06300,-83.42860
   Color: 255 255 255
   Icon: 0,0,110,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:36 UTC | Station: LPNM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 110@8G12KT | Peak Gust 1hr: 13KT @ 09:12Z | Vis: N/A | SLP: 1022.0mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:36 UTC | Station: LPNM4 | Type: NOS-WLON | Temp: 42F | Dewpt: MF | RH: M | Wind: 110@8G12KT | Peak Gust 1hr: 12KT @ 09:18Z | Vis: N/A | SLP: 1022.0mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "42"
   Color: 255 255 255
@@ -16944,7 +17036,7 @@ Object: 45.06300,-83.42860
   Color: 255 255 255
   Icon: 0,0,114,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: LPNM4 | Type: NOS-WLON | Temp: 43F | Dewpt: MF | RH: M | Wind: 114@13KT | Peak Gust 1hr: 16KT @ 10:24Z | Vis: N/A | SLP: 1021.3mb | Pres Tend: -1.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: LPNM4 | Type: NOS-WLON | Temp: 43F | Dewpt: MF | RH: M | Wind: 114@13KT | Peak Gust 1hr: 16KT @ 10:24Z | Vis: N/A | SLP: 1021.3mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "43"
   Color: 255 255 255
@@ -17167,7 +17259,7 @@ Object: 45.06300,-83.42860
   Text: 0, -20, 1, "G13"
 End:
 
-TimeRange: 2026-12-04T12:55:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:55:00Z 2026-12-04T16:15:15Z
 Object: 45.06300,-83.42860
   Color: 255 255 255
   Icon: 0,0,132,1,4,1.0, ""
@@ -17358,7 +17450,7 @@ End:
 TimeRange: 2026-12-04T11:07:00Z 2026-12-04T11:18:00Z
 Object: 42.62100,-82.52700
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: AGCM4 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1020.6mb | Pres Tend: +0.2mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: AGCM4 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1020.6mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 255 255
   Text: 16, 12, 1, "206"
 End:
@@ -17431,7 +17523,7 @@ Object: 42.62100,-82.52700
   Text: 16, 12, 1, "202"
 End:
 
-TimeRange: 2026-12-04T11:55:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T11:55:00Z 2026-12-04T16:15:15Z
 Object: 42.62100,-82.52700
   Color: 255 255 255
   Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:00 UTC | Station: AGCM4 | Type: NOS-WLON | Temp: 45F | Dewpt: MF | RH: M | Wind: M@0KT | Peak Gust 1hr: N/A | Vis: N/A | SLP: 1020.1mb | Pres Tend: -0.3mb/3hr | Waves: N/A"
@@ -17446,7 +17538,7 @@ Object: 44.53800,-88.00300
   Color: 255 255 255
   Icon: 0,0,60,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:18 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 060@7KT | Peak Gust 1hr: 10KT @ 09:12Z | Vis: N/A | SLP: 1016.9mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:18 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 060@7KT | Peak Gust 1hr: 9KT @ 09:18Z | Vis: N/A | SLP: 1016.9mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 255 255
   Text: 16, 12, 1, "169"
 End:
@@ -17456,7 +17548,7 @@ Object: 44.53800,-88.00300
   Color: 255 255 255
   Icon: 0,0,50,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:24 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 050@7KT | Peak Gust 1hr: 10KT @ 09:12Z | Vis: N/A | SLP: 1016.8mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:24 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 050@7KT | Peak Gust 1hr: 9KT @ 09:18Z | Vis: N/A | SLP: 1016.8mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "44"
   Color: 255 255 255
@@ -17468,7 +17560,7 @@ Object: 44.53800,-88.00300
   Color: 255 255 255
   Icon: 0,0,50,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:30 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 050@7KT | Peak Gust 1hr: 10KT @ 09:12Z | Vis: N/A | SLP: 1016.6mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:30 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 050@7KT | Peak Gust 1hr: 9KT @ 09:18Z | Vis: N/A | SLP: 1016.6mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "44"
   Color: 255 255 255
@@ -17480,7 +17572,7 @@ Object: 44.53800,-88.00300
   Color: 255 255 255
   Icon: 0,0,50,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:36 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 050@6KT | Peak Gust 1hr: 10KT @ 09:12Z | Vis: N/A | SLP: Mmb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:36 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 050@6KT | Peak Gust 1hr: 9KT @ 09:18Z | Vis: N/A | SLP: Mmb | Pres Tend: N/A | Waves: N/A"
 End:
 
 TimeRange: 2026-12-04T09:37:00Z 2026-12-04T09:48:00Z
@@ -17488,7 +17580,7 @@ Object: 44.53800,-88.00300
   Color: 255 255 255
   Icon: 0,0,50,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:42 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 050@7KT | Peak Gust 1hr: 10KT @ 09:12Z | Vis: N/A | SLP: Mmb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:42 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 050@7KT | Peak Gust 1hr: 9KT @ 09:18Z | Vis: N/A | SLP: Mmb | Pres Tend: N/A | Waves: N/A"
 End:
 
 TimeRange: 2026-12-04T09:43:00Z 2026-12-04T09:54:00Z
@@ -17496,7 +17588,7 @@ Object: 44.53800,-88.00300
   Color: 255 255 255
   Icon: 0,0,40,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:48 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 040@5KT | Peak Gust 1hr: 10KT @ 09:12Z | Vis: N/A | SLP: Mmb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:48 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 040@5KT | Peak Gust 1hr: 9KT @ 09:18Z | Vis: N/A | SLP: Mmb | Pres Tend: N/A | Waves: N/A"
 End:
 
 TimeRange: 2026-12-04T09:49:00Z 2026-12-04T10:00:00Z
@@ -17504,7 +17596,7 @@ Object: 44.53800,-88.00300
   Color: 255 255 255
   Icon: 0,0,40,1,2,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:54 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: 43F | Dewpt: MF | RH: M | Wind: 040@5KT | Peak Gust 1hr: 10KT @ 09:12Z | Vis: N/A | SLP: 1016.2mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:54 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: 43F | Dewpt: MF | RH: M | Wind: 040@5KT | Peak Gust 1hr: 9KT @ 09:18Z | Vis: N/A | SLP: 1016.2mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "43"
   Color: 255 255 255
@@ -17516,7 +17608,7 @@ Object: 44.53800,-88.00300
   Color: 255 255 255
   Icon: 0,0,30,1,2,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 10:00 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: 43F | Dewpt: MF | RH: M | Wind: 030@5KT | Peak Gust 1hr: 10KT @ 09:12Z | Vis: N/A | SLP: 1016.2mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 10:00 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: 43F | Dewpt: MF | RH: M | Wind: 030@5KT | Peak Gust 1hr: 9KT @ 09:18Z | Vis: N/A | SLP: 1016.2mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "43"
   Color: 255 255 255
@@ -17528,7 +17620,7 @@ Object: 44.53800,-88.00300
   Color: 255 255 255
   Icon: 0,0,30,1,2,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 10:06 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 030@5KT | Peak Gust 1hr: 10KT @ 09:12Z | Vis: N/A | SLP: 1016.0mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 10:06 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 030@5KT | Peak Gust 1hr: 9KT @ 09:18Z | Vis: N/A | SLP: 1016.0mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 255 255
   Text: 16, 12, 1, "160"
 End:
@@ -17538,7 +17630,7 @@ Object: 44.53800,-88.00300
   Color: 255 255 255
   Icon: 0,0,30,1,2,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 10:12 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 030@6KT | Peak Gust 1hr: 10KT @ 09:12Z | Vis: N/A | SLP: 1015.8mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 10:12 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 030@6KT | Peak Gust 1hr: 9KT @ 09:18Z | Vis: N/A | SLP: 1015.8mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 255 255
   Text: 16, 12, 1, "158"
 End:
@@ -17646,7 +17738,7 @@ Object: 44.53800,-88.00300
   Color: 255 255 255
   Icon: 0,0,60,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 060@6KT | Peak Gust 1hr: 8KT @ 10:42Z | Vis: N/A | SLP: 1015.2mb | Pres Tend: -1.8mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 060@6KT | Peak Gust 1hr: 8KT @ 10:42Z | Vis: N/A | SLP: 1015.2mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 255 255
   Text: 16, 12, 1, "152"
 End:
@@ -17656,7 +17748,7 @@ Object: 44.53800,-88.00300
   Color: 255 255 255
   Icon: 0,0,60,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:18 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 060@6KT | Peak Gust 1hr: 8KT @ 10:42Z | Vis: N/A | SLP: 1015.0mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:18 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 060@6KT | Peak Gust 1hr: 8KT @ 10:42Z | Vis: N/A | SLP: 1015.0mb | Pres Tend: -1.9mb/3hr | Waves: N/A"
   Color: 255 255 255
   Text: 16, 12, 1, "150"
 End:
@@ -17666,7 +17758,7 @@ Object: 44.53800,-88.00300
   Color: 255 255 255
   Icon: 0,0,60,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:24 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 060@6KT | Peak Gust 1hr: 8KT @ 10:42Z | Vis: N/A | SLP: 1014.9mb | Pres Tend: -2.1mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:24 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 060@6KT | Peak Gust 1hr: 8KT @ 10:42Z | Vis: N/A | SLP: 1014.9mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "44"
   Color: 255 255 255
@@ -17678,7 +17770,7 @@ Object: 44.53800,-88.00300
   Color: 255 255 255
   Icon: 0,0,60,1,2,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:30 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 060@6KT | Peak Gust 1hr: 8KT @ 10:42Z | Vis: N/A | SLP: 1014.9mb | Pres Tend: -2.1mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:30 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 060@6KT | Peak Gust 1hr: 8KT @ 10:42Z | Vis: N/A | SLP: 1014.9mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "44"
   Color: 255 255 255
@@ -17690,7 +17782,7 @@ Object: 44.53800,-88.00300
   Color: 255 255 255
   Icon: 0,0,60,1,2,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:36 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 060@6KT | Peak Gust 1hr: 8KT @ 10:42Z | Vis: N/A | SLP: 1014.7mb | Pres Tend: -2.3mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:36 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 060@6KT | Peak Gust 1hr: 8KT @ 10:42Z | Vis: N/A | SLP: 1014.7mb | Pres Tend: -2.2mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "44"
   Color: 255 255 255
@@ -17702,7 +17794,7 @@ Object: 44.53800,-88.00300
   Color: 255 255 255
   Icon: 0,0,60,1,2,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:42 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 060@6KT | Peak Gust 1hr: 8KT @ 10:42Z | Vis: N/A | SLP: 1014.5mb | Pres Tend: -2.5mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:42 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 060@6KT | Peak Gust 1hr: 8KT @ 10:42Z | Vis: N/A | SLP: 1014.5mb | Pres Tend: -2.4mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "44"
   Color: 255 255 255
@@ -17714,7 +17806,7 @@ Object: 44.53800,-88.00300
   Color: 255 255 255
   Icon: 0,0,60,1,2,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:48 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 060@5KT | Peak Gust 1hr: 8KT @ 10:54Z | Vis: N/A | SLP: 1014.5mb | Pres Tend: -2.5mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:48 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 060@5KT | Peak Gust 1hr: 8KT @ 10:54Z | Vis: N/A | SLP: 1014.5mb | Pres Tend: -2.4mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "44"
   Color: 255 255 255
@@ -17726,7 +17818,7 @@ Object: 44.53800,-88.00300
   Color: 255 255 255
   Icon: 0,0,60,1,2,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:54 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 060@5KT | Peak Gust 1hr: 8KT @ 10:54Z | Vis: N/A | SLP: 1014.5mb | Pres Tend: -2.5mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:54 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 060@5KT | Peak Gust 1hr: 8KT @ 10:54Z | Vis: N/A | SLP: 1014.5mb | Pres Tend: -2.4mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "44"
   Color: 255 255 255
@@ -17738,7 +17830,7 @@ Object: 44.53800,-88.00300
   Color: 255 255 255
   Icon: 0,0,60,1,2,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:00 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 060@4KT | Peak Gust 1hr: 8KT @ 11:12Z | Vis: N/A | SLP: 1014.5mb | Pres Tend: -2.5mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:00 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: 44F | Dewpt: MF | RH: M | Wind: 060@4KT | Peak Gust 1hr: 8KT @ 11:12Z | Vis: N/A | SLP: 1014.5mb | Pres Tend: -2.4mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "44"
   Color: 255 255 255
@@ -17750,7 +17842,7 @@ Object: 44.53800,-88.00300
   Color: 255 255 255
   Icon: 0,0,80,1,2,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:06 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 080@2KT | Peak Gust 1hr: 8KT @ 11:12Z | Vis: N/A | SLP: 1014.4mb | Pres Tend: -2.6mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:06 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 080@2KT | Peak Gust 1hr: 8KT @ 11:12Z | Vis: N/A | SLP: 1014.4mb | Pres Tend: -2.5mb/3hr | Waves: N/A"
   Color: 255 255 255
   Text: 16, 12, 1, "144"
 End:
@@ -17760,7 +17852,7 @@ Object: 44.53800,-88.00300
   Color: 255 255 255
   Icon: 0,0,70,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:12 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 070@4KT | Peak Gust 1hr: 8KT @ 11:12Z | Vis: N/A | SLP: 1014.3mb | Pres Tend: -2.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:12 UTC | Station: GBWW3 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 070@4KT | Peak Gust 1hr: 8KT @ 11:12Z | Vis: N/A | SLP: 1014.3mb | Pres Tend: -2.6mb/3hr | Waves: N/A"
   Color: 255 255 255
   Text: 16, 12, 1, "143"
 End:
@@ -17787,7 +17879,7 @@ Object: 44.53800,-88.00300
   Text: 16, 12, 1, "142"
 End:
 
-TimeRange: 2026-12-04T12:25:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T12:25:00Z 2026-12-04T16:15:15Z
 Object: 44.53800,-88.00300
   Color: 255 255 255
   Icon: 0,0,110,1,3,1.0, ""
@@ -17804,7 +17896,7 @@ Object: 44.46500,-87.49600
   Color: 255 255 255
   Icon: 0,0,60,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:18 UTC | Station: KWNW3 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 060@9KT | Peak Gust 1hr: 13KT @ 09:12Z | Vis: N/A | SLP: 1016.7mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:18 UTC | Station: KWNW3 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 060@9KT | Peak Gust 1hr: 11KT @ 09:18Z | Vis: N/A | SLP: 1016.7mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 255 255
   Text: 16, 12, 1, "167"
 End:
@@ -17814,7 +17906,7 @@ Object: 44.46500,-87.49600
   Color: 255 255 255
   Icon: 0,0,70,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:24 UTC | Station: KWNW3 | Type: NOS-WLON | Temp: 45F | Dewpt: MF | RH: M | Wind: 070@9KT | Peak Gust 1hr: 13KT @ 09:12Z | Vis: N/A | SLP: 1016.5mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:24 UTC | Station: KWNW3 | Type: NOS-WLON | Temp: 45F | Dewpt: MF | RH: M | Wind: 070@9KT | Peak Gust 1hr: 11KT @ 09:18Z | Vis: N/A | SLP: 1016.5mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "45"
   Color: 255 255 255
@@ -17826,7 +17918,7 @@ Object: 44.46500,-87.49600
   Color: 255 255 255
   Icon: 0,0,70,1,3,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:30 UTC | Station: KWNW3 | Type: NOS-WLON | Temp: 45F | Dewpt: MF | RH: M | Wind: 070@10KT | Peak Gust 1hr: 13KT @ 09:12Z | Vis: N/A | SLP: 1016.3mb | Pres Tend: N/A | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 09:30 UTC | Station: KWNW3 | Type: NOS-WLON | Temp: 45F | Dewpt: MF | RH: M | Wind: 070@10KT | Peak Gust 1hr: 12KT @ 09:30Z | Vis: N/A | SLP: 1016.3mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "45"
   Color: 255 255 255
@@ -18006,7 +18098,7 @@ Object: 44.46500,-87.49600
   Color: 255 255 255
   Icon: 0,0,100,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: KWNW3 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 100@13G19KT | Peak Gust 1hr: 19KT @ 11:12Z | Vis: N/A | SLP: 1014.8mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:12 UTC | Station: KWNW3 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 100@13G19KT | Peak Gust 1hr: 19KT @ 11:12Z | Vis: N/A | SLP: 1014.8mb | Pres Tend: N/A | Waves: N/A"
   Color: 255 255 255
   Text: 16, 12, 1, "148"
   Color: 255 255 0
@@ -18018,7 +18110,7 @@ Object: 44.46500,-87.49600
   Color: 255 255 255
   Icon: 0,0,100,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:18 UTC | Station: KWNW3 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 100@12G17KT | Peak Gust 1hr: 19KT @ 11:12Z | Vis: N/A | SLP: 1014.8mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:18 UTC | Station: KWNW3 | Type: NOS-WLON | Temp: MF | Dewpt: MF | RH: M | Wind: 100@12G17KT | Peak Gust 1hr: 19KT @ 11:12Z | Vis: N/A | SLP: 1014.8mb | Pres Tend: -1.9mb/3hr | Waves: N/A"
   Color: 255 255 255
   Text: 16, 12, 1, "148"
   Color: 255 255 0
@@ -18030,7 +18122,7 @@ Object: 44.46500,-87.49600
   Color: 255 255 255
   Icon: 0,0,110,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:24 UTC | Station: KWNW3 | Type: NOS-WLON | Temp: 47F | Dewpt: MF | RH: M | Wind: 110@13G17KT | Peak Gust 1hr: 19KT @ 11:12Z | Vis: N/A | SLP: 1014.7mb | Pres Tend: -2.1mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:24 UTC | Station: KWNW3 | Type: NOS-WLON | Temp: 47F | Dewpt: MF | RH: M | Wind: 110@13G17KT | Peak Gust 1hr: 19KT @ 11:12Z | Vis: N/A | SLP: 1014.7mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "47"
   Color: 255 255 255
@@ -18044,7 +18136,7 @@ Object: 44.46500,-87.49600
   Color: 255 255 255
   Icon: 0,0,110,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:30 UTC | Station: KWNW3 | Type: NOS-WLON | Temp: 47F | Dewpt: MF | RH: M | Wind: 110@14KT | Peak Gust 1hr: 19KT @ 11:12Z | Vis: N/A | SLP: 1014.8mb | Pres Tend: -2.0mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:30 UTC | Station: KWNW3 | Type: NOS-WLON | Temp: 47F | Dewpt: MF | RH: M | Wind: 110@14KT | Peak Gust 1hr: 19KT @ 11:12Z | Vis: N/A | SLP: 1014.8mb | Pres Tend: -1.9mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "47"
   Color: 255 255 255
@@ -18056,7 +18148,7 @@ Object: 44.46500,-87.49600
   Color: 255 255 255
   Icon: 0,0,110,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:36 UTC | Station: KWNW3 | Type: NOS-WLON | Temp: 47F | Dewpt: MF | RH: M | Wind: 110@12KT | Peak Gust 1hr: 19KT @ 11:12Z | Vis: N/A | SLP: 1014.5mb | Pres Tend: -2.3mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:36 UTC | Station: KWNW3 | Type: NOS-WLON | Temp: 47F | Dewpt: MF | RH: M | Wind: 110@12KT | Peak Gust 1hr: 19KT @ 11:12Z | Vis: N/A | SLP: 1014.5mb | Pres Tend: -2.2mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "47"
   Color: 255 255 255
@@ -18068,7 +18160,7 @@ Object: 44.46500,-87.49600
   Color: 255 255 255
   Icon: 0,0,100,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:42 UTC | Station: KWNW3 | Type: NOS-WLON | Temp: 47F | Dewpt: MF | RH: M | Wind: 100@13G17KT | Peak Gust 1hr: 19KT @ 11:12Z | Vis: N/A | SLP: 1014.5mb | Pres Tend: -2.3mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:42 UTC | Station: KWNW3 | Type: NOS-WLON | Temp: 47F | Dewpt: MF | RH: M | Wind: 100@13G17KT | Peak Gust 1hr: 19KT @ 11:12Z | Vis: N/A | SLP: 1014.5mb | Pres Tend: -2.2mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "47"
   Color: 255 255 255
@@ -18082,7 +18174,7 @@ Object: 44.46500,-87.49600
   Color: 255 255 255
   Icon: 0,0,110,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:48 UTC | Station: KWNW3 | Type: NOS-WLON | Temp: 47F | Dewpt: MF | RH: M | Wind: 110@13KT | Peak Gust 1hr: 19KT @ 11:12Z | Vis: N/A | SLP: 1014.4mb | Pres Tend: -2.4mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:48 UTC | Station: KWNW3 | Type: NOS-WLON | Temp: 47F | Dewpt: MF | RH: M | Wind: 110@13KT | Peak Gust 1hr: 19KT @ 11:12Z | Vis: N/A | SLP: 1014.4mb | Pres Tend: -2.3mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "47"
   Color: 255 255 255
@@ -18094,7 +18186,7 @@ Object: 44.46500,-87.49600
   Color: 255 255 255
   Icon: 0,0,110,1,4,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:54 UTC | Station: KWNW3 | Type: NOS-WLON | Temp: 47F | Dewpt: MF | RH: M | Wind: 110@13G17KT | Peak Gust 1hr: 19KT @ 11:12Z | Vis: N/A | SLP: 1014.3mb | Pres Tend: -2.5mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 11:54 UTC | Station: KWNW3 | Type: NOS-WLON | Temp: 47F | Dewpt: MF | RH: M | Wind: 110@13G17KT | Peak Gust 1hr: 19KT @ 11:12Z | Vis: N/A | SLP: 1014.3mb | Pres Tend: -2.4mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "47"
   Color: 255 255 255
@@ -18103,12 +18195,12 @@ Object: 44.46500,-87.49600
   Text: 0, -20, 1, "G17"
 End:
 
-TimeRange: 2026-12-04T11:55:00Z 2026-12-04T16:12:44Z
+TimeRange: 2026-12-04T11:55:00Z 2026-12-04T16:15:15Z
 Object: 44.46500,-87.49600
   Color: 255 255 255
   Icon: 0,0,110,1,5,1.0, ""
   Color: 255 255 255
-  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:00 UTC | Station: KWNW3 | Type: NOS-WLON | Temp: 47F | Dewpt: MF | RH: M | Wind: 110@13G18KT | Peak Gust 1hr: 19KT @ 11:12Z | Vis: N/A | SLP: 1014.1mb | Pres Tend: -2.7mb/3hr | Waves: N/A"
+  Icon: 0,0,0,2,5, "Obs Time: 2026-12-04 12:00 UTC | Station: KWNW3 | Type: NOS-WLON | Temp: 47F | Dewpt: MF | RH: M | Wind: 110@13G18KT | Peak Gust 1hr: 19KT @ 11:12Z | Vis: N/A | SLP: 1014.1mb | Pres Tend: -2.6mb/3hr | Waves: N/A"
   Color: 255 100 100
   Text: -16, 12, 1, "47"
   Color: 255 255 255
