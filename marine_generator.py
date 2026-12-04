@@ -96,6 +96,9 @@ WHITELIST_STATION_MAP = {
     "PILM4": "C-MAN", "STDM4": "C-MAN"
 }
 
+# Synoptic Mesonet IDs associated with ships / marine VOS feeds (e.g., Ship/Buoy, GLOS, NDBC)
+SYNOPTIC_SHIP_MNET_IDS = {"27", "86", "146"}
+
 BLACKLIST_STATIONS = set()
 STATION_MAP = {}
 STATION_COORDINATE_OVERRIDES = {
@@ -170,6 +173,16 @@ def calculate_dewpoint_f(temp_f, rh_percent):
         return int(round((dew_c * 9 / 5) + 32))
     except Exception:
         return None
+
+def format_wave_hover(wave_h_ft, wave_p_sec, wave_dir_deg):
+    wave_parts = []
+    if wave_h_ft is not None:
+        wave_parts.append(f"{wave_h_ft:.1f}ft")
+    if wave_p_sec is not None:
+        wave_parts.append(f"@ {wave_p_sec}s")
+    if wave_dir_deg is not None:
+        wave_parts.append(f"from {wave_dir_deg:03d}°")
+    return " ".join(wave_parts) if wave_parts else "N/A"
 
 def get_wind_barb_index(speed_knots, direction_deg):
     if speed_knots is None or speed_knots < 3 or direction_deg is None:
@@ -292,7 +305,7 @@ def get_max_gust_1h(observations, target_idx, timestamps):
 # ==========================================
 # NWS SHIP INGESTION ROUTINE
 # ==========================================
-def fetch_glos_ships(network_blocks, now_utc):
+def fetch_glos_ships(network_blocks, now_utc, seen_ship_names):
     """Fetches real-time ship observations from NWS Duluth JSON endpoint and formats them to placefile syntax."""
     print("Fetching live ship observations from NWS Duluth platform...")
     headers = {
@@ -332,7 +345,7 @@ def fetch_glos_ships(network_blocks, now_utc):
         props = vessel.get("properties", vessel)
         geom = vessel.get("geometry", {})
 
-        ship_name = str(props.get("name") or props.get("ship_name") or props.get("id") or props.get("callsign") or "Unknown Vessel")
+        ship_name = str(props.get("name") or props.get("ship_name") or props.get("id") or props.get("callsign") or "Unknown Vessel").strip()
 
         obs_entries = []
         for pkey, pval in props.items():
@@ -382,13 +395,17 @@ def fetch_glos_ships(network_blocks, now_utc):
                 skipped_old += 1
                 continue
 
-            # Parse meteorological fields early to filter out empty observations
+            # Parse meteorological & oceanographic fields early to filter out empty observations
             temp_raw = obs.get("V-T") or obs.get("temp") or obs.get("air_temp")
             dew_raw = obs.get("V-TD") or obs.get("dewp") or obs.get("dew_point")
             speed_raw = obs.get("V-FF") or obs.get("wspd") or obs.get("wind_speed")
             gust_raw = obs.get("gust") or obs.get("wind_gust")
             wind_dir_raw = obs.get("V-DD") or obs.get("wdir") or obs.get("wind_dir")
             slp_raw = obs.get("V-SLP") or obs.get("slp") or obs.get("pressure")
+
+            wave_h_raw = obs.get("V-WH") or obs.get("wave_height") or obs.get("wvhgt") or obs.get("sea_hgt") or obs.get("swell_hgt")
+            wave_p_raw = obs.get("V-WP") or obs.get("wave_period") or obs.get("wvper") or obs.get("sea_per") or obs.get("swell_per")
+            wave_d_raw = obs.get("V-WD") or obs.get("wave_dir") or obs.get("wvdir") or obs.get("swell_dir")
 
             temp_f = None
             if temp_raw is not None:
@@ -432,12 +449,41 @@ def fetch_glos_ships(network_blocks, now_utc):
 
             slp_mb = normalize_pressure_to_mb(slp_raw)
 
-            # Skip observation if all meteorological elements are missing
+            wave_h_ft = None
+            if wave_h_raw is not None:
+                try:
+                    wh_val = float(wave_h_raw)
+                    if wh_val >= 0:
+                        # V-WH in NWS/WMO feeds is typically meters; convert to feet
+                        wave_h_ft = round(wh_val * 3.28084, 1) if obs.get("V-WH") is not None else round(wh_val, 1)
+                except (ValueError, TypeError):
+                    pass
+
+            wave_p_sec = None
+            if wave_p_raw is not None:
+                try:
+                    wp_val = float(wave_p_raw)
+                    if wp_val > 0:
+                        wave_p_sec = int(round(wp_val))
+                except (ValueError, TypeError):
+                    pass
+
+            wave_dir_deg = None
+            if wave_d_raw is not None:
+                try:
+                    wd_val = int(round(float(wave_d_raw))) % 360
+                    wave_dir_deg = 360 if wd_val == 0 else wd_val
+                except (ValueError, TypeError):
+                    pass
+
+            # Skip observation if all meteorological and oceanographic elements are missing
             has_valid_wind = (has_speed and wind_dir is not None) or (gust_kt is not None)
-            if temp_f is None and dew_f is None and slp_mb is None and not has_valid_wind:
+            has_valid_wave = (wave_h_ft is not None) or (wave_p_sec is not None) or (wave_dir_deg is not None)
+            if temp_f is None and dew_f is None and slp_mb is None and not has_valid_wind and not has_valid_wave:
                 skipped_empty += 1
                 continue
 
+            seen_ship_names.add(ship_name.upper())
             parsed_obs = {
                 "temp_f": temp_f,
                 "dew_f": dew_f,
@@ -445,6 +491,9 @@ def fetch_glos_ships(network_blocks, now_utc):
                 "gust_kt": gust_kt,
                 "wind_dir": wind_dir,
                 "slp_mb": slp_mb,
+                "wave_h_ft": wave_h_ft,
+                "wave_p_sec": wave_p_sec,
+                "wave_dir_deg": wave_dir_deg,
             }
             ship_obs_list.append((dt_ob, ship_name, lat, lon, parsed_obs))
 
@@ -469,6 +518,9 @@ def fetch_glos_ships(network_blocks, now_utc):
         gust_kt = obs["gust_kt"]
         wind_dir = obs["wind_dir"]
         slp_mb = obs["slp_mb"]
+        wave_h_ft = obs["wave_h_ft"]
+        wave_p_sec = obs["wave_p_sec"]
+        wave_dir_deg = obs["wave_dir_deg"]
         slp_str = sanitize_slp(slp_mb)
 
         tf_display = f"{temp_f}" if temp_f is not None else "M"
@@ -481,17 +533,19 @@ def fetch_glos_ships(network_blocks, now_utc):
             and gust_kt > (speed_kt + 3)
         )
         wind_display = f"{wind_dir_display:03d}@{speed_kt}G{gust_kt}KT" if (has_gust and wind_dir is not None) else (f"{wind_dir_display:03d}@{speed_kt}KT" if wind_dir is not None else "M")
+        wave_hover = format_wave_hover(wave_h_ft, wave_p_sec, wave_dir_deg)
 
         hover_text = (
             f"Obs Time: {ob_time_str} | Ship: {ship_name} | Type: VOS/Freighter | "
             f"Temp: {tf_display}F | Dewpt: {df_display}F | Wind: {wind_display} | "
-            f"SLP: {f'{slp_mb:.1f}' if slp_mb else 'M'}mb"
+            f"SLP: {f'{slp_mb:.1f}' if slp_mb else 'M'}mb | Waves: {wave_hover}"
         )
 
         color_temp = "255 100 100"
         color_dew  = "100 255 100"
         color_slp  = "255 255 255"
         color_gust = "255 255 0"
+        color_wave = "0 220 255"
 
         max_wind_kt = gust_kt if gust_kt is not None else speed_kt
         if max_wind_kt >= 39:
@@ -528,6 +582,13 @@ def fetch_glos_ships(network_blocks, now_utc):
             station_lines.append(f"  Color: {color_dew}")
             station_lines.append(f'  Text: -16, -12, 1, "{df_display}"')
 
+        if wave_h_ft is not None:
+            wave_map_label = f"{wave_h_ft:.1f}ft"
+            if wave_p_sec is not None:
+                wave_map_label += f"/{wave_p_sec}s"
+            station_lines.append(f"  Color: {color_wave}")
+            station_lines.append(f'  Text: 16, -12, 1, "{wave_map_label}"')
+
         if has_gust:
             station_lines.append(f"  Color: {color_gust}")
             station_lines.append(f'  Text: 0, -20, 1, "G{gust_kt}"')
@@ -556,6 +617,12 @@ def main():
     run_time = now_utc.strftime('%Y-%m-%d %H:%M:%S UTC')
     cutoff_time = now_utc - timedelta(hours=LOOKBACK_HOURS)
     fmt = "%Y-%m-%dT%H:%M:%SZ"
+
+    network_blocks = {}
+    seen_ship_names = set()
+
+    # Fetch NWS Duluth ships first so Synoptic can backfill any un-whitelisted ships without duplicates
+    fetch_glos_ships(network_blocks, now_utc, seen_ship_names)
     
     api_params = {
         "token": api_token,
@@ -581,9 +648,7 @@ def main():
     if not data:
         data = {}
 
-    network_blocks = {}
     seen_stations = set()
-
     stations_list = data.get("STATION", [])
     
     stations_list.sort(
@@ -595,6 +660,9 @@ def main():
     if stations_list:
         for station in stations_list:
             raw_stid = station.get("STID", "UNKNOWN").upper()
+            stn_name = str(station.get("NAME", "")).strip()
+            mnet_id = str(station.get("MNET_ID", ""))
+            mnet_shortname = str(station.get("MNET_SHORTNAME", "")).upper()
             
             if raw_stid.startswith("NDBC") and len(raw_stid) > 4:
                 mapped_stid = raw_stid[4:]
@@ -610,12 +678,24 @@ def main():
                 continue
 
             mnet = None
+            is_synoptic_ship = False
             if raw_stid in WHITELIST_STATION_MAP:
                 mnet = WHITELIST_STATION_MAP[raw_stid]
             elif stid in WHITELIST_STATION_MAP:
                 mnet = WHITELIST_STATION_MAP[stid]
             elif mapped_stid in WHITELIST_STATION_MAP:
                 mnet = WHITELIST_STATION_MAP[mapped_stid]
+            elif (
+                mnet_id in SYNOPTIC_SHIP_MNET_IDS
+                or "SHIP" in mnet_shortname
+                or "SHIP" in stn_name.upper()
+                or "VESSEL" in stn_name.upper()
+            ):
+                # Route Synoptic-ingested ships/vessels into Ships (GLOS) if not already loaded from NWS
+                if stid in seen_ship_names or raw_stid in seen_ship_names or stn_name.upper() in seen_ship_names:
+                    continue
+                mnet = "Ships (GLOS)"
+                is_synoptic_ship = True
 
             if not mnet:
                 continue
@@ -658,6 +738,10 @@ def main():
                 except Exception:
                     continue
 
+                # Support moving vessel coordinates per timestamp if Synoptic reports them
+                ob_lat = get_obs_val(observations, ["latitude"], idx) or lat
+                ob_lon = get_obs_val(observations, ["longitude"], idx) or lon
+
                 temp_c = get_obs_val(observations, ["air_temp"], idx)
                 dew_c = get_obs_val(observations, ["dew_point"], idx)
                 rh_pct = get_obs_val(observations, ["relative_humidity"], idx)
@@ -684,9 +768,9 @@ def main():
                 slp_mb = get_best_slp(observations, idx, elev_meters, temp_c)
                 vis_str = format_visibility_str(raw_vis)
 
-                wave_h_m = get_obs_val(observations, ["wave_height"], idx)
-                wave_p_s = get_obs_val(observations, ["dominant_wave_period", "wave_period"], idx)
-                wave_dir = get_obs_val(observations, ["wave_direction"], idx)
+                wave_h_m = get_obs_val(observations, ["wave_height", "significant_wave_height", "primary_swell_wave_height"], idx)
+                wave_p_s = get_obs_val(observations, ["dominant_wave_period", "wave_period", "average_wave_period", "primary_swell_wave_period"], idx)
+                wave_dir = get_obs_val(observations, ["wave_direction", "mean_wave_direction"], idx)
 
                 wave_h_ft = round(wave_h_m * 3.28084, 1) if wave_h_m is not None and wave_h_m >= 0 else None
                 wave_p_sec = int(round(wave_p_s)) if wave_p_s is not None and wave_p_s > 0 else None
@@ -709,6 +793,8 @@ def main():
                     continue
 
                 valid_obs.append((dt_ob, idx, {
+                    "lat": ob_lat,
+                    "lon": ob_lon,
                     "temp_c": temp_c,
                     "temp_f": temp_f,
                     "dew_f": dew_f,
@@ -737,6 +823,8 @@ def main():
 
                 ob_time_str = dt_ob.strftime("%Y-%m-%d %H:%M UTC")
 
+                ob_lat = parsed["lat"]
+                ob_lon = parsed["lon"]
                 temp_c = parsed["temp_c"]
                 temp_f = parsed["temp_f"]
                 dew_f = parsed["dew_f"]
@@ -789,18 +877,13 @@ def main():
                     wind_display = f"M@{speed_kt}G{gust_kt}KT" if has_gust else f"M@{speed_kt}KT"
 
                 vis_hover = f"{vis_str}SM" if vis_str else "N/A"
+                wave_hover = format_wave_hover(wave_h_ft, wave_p_sec, wave_dir_deg)
 
-                wave_parts = []
-                if wave_h_ft is not None:
-                    wave_parts.append(f"{wave_h_ft:.1f}ft")
-                if wave_p_sec is not None:
-                    wave_parts.append(f"@ {wave_p_sec}s")
-                if wave_dir_deg is not None:
-                    wave_parts.append(f"from {wave_dir_deg:03d}°")
-                wave_hover = " ".join(wave_parts) if wave_parts else "N/A"
+                label_prefix = "Ship" if is_synoptic_ship else "Station"
+                display_id = stn_name if (is_synoptic_ship and stn_name) else stid
 
                 hover_text = (
-                    f"Obs Time: {ob_time_str} | Station: {stid} | Type: {mnet} | "
+                    f"Obs Time: {ob_time_str} | {label_prefix}: {display_id} | Type: {mnet} | "
                     f"Temp: {tf_display}F | Dewpt: {df_display}F | RH: {rh_display} | Wind: {wind_display} | "
                     f"Peak Gust 1hr: {max_gust_1h_str} | Vis: {vis_hover} | SLP: {f'{slp_mb:.1f}' if slp_mb else 'M'}mb | "
                     f"Pres Tend: {p_tend_str} | Waves: {wave_hover}"
@@ -808,7 +891,7 @@ def main():
 
                 station_lines = []
                 station_lines.append(f"TimeRange: {start_range} {end_range}")
-                station_lines.append(f"Object: {lat:.5f},{lon:.5f}")
+                station_lines.append(f"Object: {ob_lat:.5f},{ob_lon:.5f}")
 
                 barb_speed = max(speed_kt, gust_kt if gust_kt is not None else 0)
                 if barb_speed >= 3 and wind_dir is not None:
@@ -823,6 +906,10 @@ def main():
                 if tf_display != "M":
                     station_lines.append(f"  Color: {color_temp}")
                     station_lines.append(f'  Text: -16, 12, 1, "{tf_display}"')
+
+                if is_synoptic_ship:
+                    station_lines.append("  Color: 255 200 0")
+                    station_lines.append(f'  Text: 0, 22, 1, "{display_id}"')
 
                 if raw_vis is not None and vis_str:
                     try:
@@ -859,8 +946,6 @@ def main():
 
                 if station_lines:
                     network_blocks.setdefault(mnet, []).extend(station_lines)
-
-    fetch_glos_ships(network_blocks, now_utc)
 
     header_lines = [
         "; Created by: Bryan J. Howell and Gemini",
