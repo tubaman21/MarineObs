@@ -319,6 +319,7 @@ def fetch_glos_ships(network_blocks, now_utc):
     ship_count = 0
     skipped_old = 0
     skipped_bbox = 0
+    skipped_empty = 0
     cutoff_time = now_utc - timedelta(hours=SHIP_LOOKBACK_HOURS)
     fmt = "%Y-%m-%dT%H:%M:%SZ"
 
@@ -381,73 +382,93 @@ def fetch_glos_ships(network_blocks, now_utc):
                 skipped_old += 1
                 continue
 
-            ship_obs_list.append((dt_ob, ship_name, lat, lon, obs))
+            # Parse meteorological fields early to filter out empty observations
+            temp_raw = obs.get("V-T") or obs.get("temp") or obs.get("air_temp")
+            dew_raw = obs.get("V-TD") or obs.get("dewp") or obs.get("dew_point")
+            speed_raw = obs.get("V-FF") or obs.get("wspd") or obs.get("wind_speed")
+            gust_raw = obs.get("gust") or obs.get("wind_gust")
+            wind_dir_raw = obs.get("V-DD") or obs.get("wdir") or obs.get("wind_dir")
+            slp_raw = obs.get("V-SLP") or obs.get("slp") or obs.get("pressure")
+
+            temp_f = None
+            if temp_raw is not None:
+                try:
+                    t_val = float(temp_raw)
+                    temp_f = int(round((t_val - 273.15) * 9 / 5 + 32)) if t_val > 200.0 else int(round(t_val))
+                except (ValueError, TypeError):
+                    pass
+
+            dew_f = None
+            if dew_raw is not None:
+                try:
+                    d_val = float(dew_raw)
+                    dew_f = int(round((d_val - 273.15) * 9 / 5 + 32)) if d_val > 200.0 else int(round(d_val))
+                except (ValueError, TypeError):
+                    pass
+
+            speed_kt = 0
+            has_speed = False
+            if speed_raw is not None:
+                try:
+                    sp_val = float(speed_raw)
+                    speed_kt = int(round(sp_val * 1.94384)) if (sp_val < 100.0 and obs.get("V-FF") is not None) else int(round(sp_val))
+                    has_speed = True
+                except (ValueError, TypeError):
+                    pass
+
+            gust_kt = None
+            if gust_raw is not None:
+                try:
+                    gust_kt = int(round(float(gust_raw)))
+                except (ValueError, TypeError):
+                    pass
+
+            wind_dir = None
+            if wind_dir_raw is not None:
+                try:
+                    wind_dir = round(float(wind_dir_raw))
+                except (ValueError, TypeError):
+                    pass
+
+            slp_mb = normalize_pressure_to_mb(slp_raw)
+
+            # Skip observation if all meteorological elements are missing
+            has_valid_wind = (has_speed and wind_dir is not None) or (gust_kt is not None)
+            if temp_f is None and dew_f is None and slp_mb is None and not has_valid_wind:
+                skipped_empty += 1
+                continue
+
+            parsed_obs = {
+                "temp_f": temp_f,
+                "dew_f": dew_f,
+                "speed_kt": speed_kt,
+                "gust_kt": gust_kt,
+                "wind_dir": wind_dir,
+                "slp_mb": slp_mb,
+            }
+            ship_obs_list.append((dt_ob, ship_name, lat, lon, parsed_obs))
 
     ship_obs_list.sort(key=lambda item: item[0])
 
     for i, (dt_ob, ship_name, lat, lon, obs) in enumerate(ship_obs_list):
         start_range = (dt_ob - timedelta(minutes=5)).strftime(fmt)
         
-        # Link end_range to next observation or extend to future placefile end cutoff
+        # Link end_range directly to the next valid observation for this vessel
         next_dt = None
         for next_ob in ship_obs_list[i + 1:]:
             if next_ob[1] == ship_name and next_ob[0] > dt_ob:
                 next_dt = next_ob[0]
                 break
 
-        if next_dt:
-            end_range = next_dt.strftime(fmt)
-        else:
-            end_range = (now_utc + timedelta(hours=3)).strftime(fmt)
-
+        end_range = next_dt.strftime(fmt) if next_dt else (now_utc + timedelta(hours=3)).strftime(fmt)
         ob_time_str = dt_ob.strftime("%Y-%m-%d %H:%M UTC")
 
-        temp_raw = obs.get("V-T") or obs.get("temp") or obs.get("air_temp")
-        dew_raw = obs.get("V-TD") or obs.get("dewp") or obs.get("dew_point")
-        speed_raw = obs.get("V-FF") or obs.get("wspd") or obs.get("wind_speed")
-        gust_raw = obs.get("gust") or obs.get("wind_gust")
-        wind_dir_raw = obs.get("V-DD") or obs.get("wdir") or obs.get("wind_dir")
-        slp_raw = obs.get("V-SLP") or obs.get("slp") or obs.get("pressure")
-
-        temp_f = None
-        if temp_raw is not None:
-            try:
-                t_val = float(temp_raw)
-                temp_f = int(round((t_val - 273.15) * 9 / 5 + 32)) if t_val > 200.0 else int(round(t_val))
-            except (ValueError, TypeError):
-                pass
-
-        dew_f = None
-        if dew_raw is not None:
-            try:
-                d_val = float(dew_raw)
-                dew_f = int(round((d_val - 273.15) * 9 / 5 + 32)) if d_val > 200.0 else int(round(d_val))
-            except (ValueError, TypeError):
-                pass
-
-        speed_kt = 0
-        if speed_raw is not None:
-            try:
-                sp_val = float(speed_raw)
-                speed_kt = int(round(sp_val * 1.94384)) if (sp_val < 100.0 and obs.get("V-FF") is not None) else int(round(sp_val))
-            except (ValueError, TypeError):
-                pass
-
-        gust_kt = None
-        if gust_raw is not None:
-            try:
-                gust_kt = int(round(float(gust_raw)))
-            except (ValueError, TypeError):
-                pass
-
-        wind_dir = None
-        if wind_dir_raw is not None:
-            try:
-                wind_dir = round(float(wind_dir_raw))
-            except (ValueError, TypeError):
-                pass
-
-        slp_mb = normalize_pressure_to_mb(slp_raw)
+        temp_f = obs["temp_f"]
+        dew_f = obs["dew_f"]
+        speed_kt = obs["speed_kt"]
+        gust_kt = obs["gust_kt"]
+        wind_dir = obs["wind_dir"]
+        slp_mb = obs["slp_mb"]
         slp_str = sanitize_slp(slp_mb)
 
         tf_display = f"{temp_f}" if temp_f is not None else "M"
@@ -517,7 +538,7 @@ def fetch_glos_ships(network_blocks, now_utc):
         network_blocks.setdefault("Ships (GLOS)", []).extend(station_lines)
         ship_count += 1
 
-    print(f"NWS Ship inspection breakdown: {skipped_bbox} out of bbox, {skipped_old} older than cutoff.")
+    print(f"NWS Ship inspection breakdown: {skipped_bbox} out of bbox, {skipped_old} older than cutoff, {skipped_empty} empty.")
     print(f"Successfully processed {ship_count} active ship observations from NWS Duluth within the {SHIP_LOOKBACK_HOURS}-hour window.")
 
 # ==========================================
@@ -632,23 +653,10 @@ def main():
             for idx, ts_str in enumerate(timestamps):
                 try:
                     dt_ob = datetime.strptime(ts_str, fmt).replace(tzinfo=timezone.utc)
-                    if dt_ob >= cutoff_time:
-                        valid_obs.append((dt_ob, idx))
+                    if dt_ob < cutoff_time:
+                        continue
                 except Exception:
                     continue
-
-            valid_obs.sort(key=lambda item: item[0])
-
-            for i, (dt_ob, idx) in enumerate(valid_obs):
-                start_range = (dt_ob - timedelta(minutes=5)).strftime(fmt)
-                
-                if i < len(valid_obs) - 1:
-                    next_dt, _ = valid_obs[i + 1]
-                    end_range = next_dt.strftime(fmt)
-                else:
-                    end_range = (now_utc + timedelta(hours=3)).strftime(fmt)
-
-                ob_time_str = dt_ob.strftime("%Y-%m-%d %H:%M UTC")
 
                 temp_c = get_obs_val(observations, ["air_temp"], idx)
                 dew_c = get_obs_val(observations, ["dew_point"], idx)
@@ -669,19 +677,67 @@ def main():
                 if dew_f is None and temp_f is not None and rh_pct is not None:
                     dew_f = calculate_dewpoint_f(temp_f, rh_pct)
 
-                speed_kt = int(round(speed_ms * 1.94384)) if speed_ms is not None else 0
-
-                slp_mb = get_best_slp(observations, idx, elev_meters, temp_c)
-                p_tend_str = get_pressure_tendency_str(observations, idx, timestamps, elev_meters, temp_c)
-                max_gust_1h_str = get_max_gust_1h(observations, idx, timestamps)
-                vis_str = format_visibility_str(raw_vis)
-
-                sky_code = get_obs_val(observations, ["cloud_layer_1_code"], idx)
-
                 if temp_f is not None and (temp_f < -50 or temp_f > 130): temp_f = None
                 if dew_f is not None and (dew_f < -60 or dew_f > 100): dew_f = None
                 if temp_f is not None and dew_f is not None and dew_f > temp_f: dew_f = None
 
+                slp_mb = get_best_slp(observations, idx, elev_meters, temp_c)
+                vis_str = format_visibility_str(raw_vis)
+
+                # Skip timestamp if all meteorological elements are missing
+                has_valid_wind = (speed_ms is not None and wind_dir is not None) or (gust_kt is not None)
+                if (
+                    temp_f is None
+                    and dew_f is None
+                    and slp_mb is None
+                    and not has_valid_wind
+                    and vis_str is None
+                    and (rh_pct is None or math.isnan(rh_pct))
+                ):
+                    continue
+
+                valid_obs.append((dt_ob, idx, {
+                    "temp_c": temp_c,
+                    "temp_f": temp_f,
+                    "dew_f": dew_f,
+                    "rh_pct": rh_pct,
+                    "gust_kt": gust_kt,
+                    "speed_ms": speed_ms,
+                    "wind_dir": wind_dir,
+                    "raw_vis": raw_vis,
+                    "vis_str": vis_str,
+                    "slp_mb": slp_mb,
+                }))
+
+            valid_obs.sort(key=lambda item: item[0])
+
+            for i, (dt_ob, idx, parsed) in enumerate(valid_obs):
+                start_range = (dt_ob - timedelta(minutes=5)).strftime(fmt)
+                
+                if i < len(valid_obs) - 1:
+                    next_dt, _, _ = valid_obs[i + 1]
+                    end_range = next_dt.strftime(fmt)
+                else:
+                    end_range = (now_utc + timedelta(hours=3)).strftime(fmt)
+
+                ob_time_str = dt_ob.strftime("%Y-%m-%d %H:%M UTC")
+
+                temp_c = parsed["temp_c"]
+                temp_f = parsed["temp_f"]
+                dew_f = parsed["dew_f"]
+                rh_pct = parsed["rh_pct"]
+                gust_kt = parsed["gust_kt"]
+                speed_ms = parsed["speed_ms"]
+                wind_dir = parsed["wind_dir"]
+                raw_vis = parsed["raw_vis"]
+                vis_str = parsed["vis_str"]
+                slp_mb = parsed["slp_mb"]
+
+                speed_kt = int(round(speed_ms * 1.94384)) if speed_ms is not None else 0
+                p_tend_str = get_pressure_tendency_str(observations, idx, timestamps, elev_meters, temp_c)
+                max_gust_1h_str = get_max_gust_1h(observations, idx, timestamps)
+
+                sky_code = get_obs_val(observations, ["cloud_layer_1_code"], idx)
                 slp_str = sanitize_slp(slp_mb)
                 sky_icon_idx = get_sky_cover_icon(sky_code)
 
