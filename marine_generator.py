@@ -684,13 +684,25 @@ def main():
                 slp_mb = get_best_slp(observations, idx, elev_meters, temp_c)
                 vis_str = format_visibility_str(raw_vis)
 
-                # Skip timestamp if all meteorological elements are missing
+                wave_h_m = get_obs_val(observations, ["wave_height"], idx)
+                wave_p_s = get_obs_val(observations, ["dominant_wave_period", "wave_period"], idx)
+                wave_dir = get_obs_val(observations, ["wave_direction"], idx)
+
+                wave_h_ft = round(wave_h_m * 3.28084, 1) if wave_h_m is not None and wave_h_m >= 0 else None
+                wave_p_sec = int(round(wave_p_s)) if wave_p_s is not None and wave_p_s > 0 else None
+                wave_dir_deg = int(round(wave_dir)) % 360 if wave_dir is not None else None
+                if wave_dir_deg == 0 and wave_dir is not None:
+                    wave_dir_deg = 360
+
+                # Skip timestamp if all meteorological and oceanographic elements are missing
                 has_valid_wind = (speed_ms is not None and wind_dir is not None) or (gust_kt is not None)
+                has_valid_wave = (wave_h_ft is not None) or (wave_p_sec is not None) or (wave_dir_deg is not None)
                 if (
                     temp_f is None
                     and dew_f is None
                     and slp_mb is None
                     and not has_valid_wind
+                    and not has_valid_wave
                     and vis_str is None
                     and (rh_pct is None or math.isnan(rh_pct))
                 ):
@@ -707,6 +719,9 @@ def main():
                     "raw_vis": raw_vis,
                     "vis_str": vis_str,
                     "slp_mb": slp_mb,
+                    "wave_h_ft": wave_h_ft,
+                    "wave_p_sec": wave_p_sec,
+                    "wave_dir_deg": wave_dir_deg,
                 }))
 
             valid_obs.sort(key=lambda item: item[0])
@@ -732,6 +747,9 @@ def main():
                 raw_vis = parsed["raw_vis"]
                 vis_str = parsed["vis_str"]
                 slp_mb = parsed["slp_mb"]
+                wave_h_ft = parsed["wave_h_ft"]
+                wave_p_sec = parsed["wave_p_sec"]
+                wave_dir_deg = parsed["wave_dir_deg"]
 
                 speed_kt = int(round(speed_ms * 1.94384)) if speed_ms is not None else 0
                 p_tend_str = get_pressure_tendency_str(observations, idx, timestamps, elev_meters, temp_c)
@@ -750,6 +768,7 @@ def main():
                 color_dew  = "100 255 100"
                 color_slp  = "255 255 255"
                 color_gust = "255 255 0"
+                color_wave = "0 220 255"
 
                 max_wind_kt = gust_kt if gust_kt is not None else speed_kt
 
@@ -771,11 +790,20 @@ def main():
 
                 vis_hover = f"{vis_str}SM" if vis_str else "N/A"
 
+                wave_parts = []
+                if wave_h_ft is not None:
+                    wave_parts.append(f"{wave_h_ft:.1f}ft")
+                if wave_p_sec is not None:
+                    wave_parts.append(f"@ {wave_p_sec}s")
+                if wave_dir_deg is not None:
+                    wave_parts.append(f"from {wave_dir_deg:03d}°")
+                wave_hover = " ".join(wave_parts) if wave_parts else "N/A"
+
                 hover_text = (
                     f"Obs Time: {ob_time_str} | Station: {stid} | Type: {mnet} | "
                     f"Temp: {tf_display}F | Dewpt: {df_display}F | RH: {rh_display} | Wind: {wind_display} | "
                     f"Peak Gust 1hr: {max_gust_1h_str} | Vis: {vis_hover} | SLP: {f'{slp_mb:.1f}' if slp_mb else 'M'}mb | "
-                    f"Pres Tend: {p_tend_str}"
+                    f"Pres Tend: {p_tend_str} | Waves: {wave_hover}"
                 )
 
                 station_lines = []
@@ -814,6 +842,13 @@ def main():
                 if df_display != "M":
                     station_lines.append(f"  Color: {color_dew}")
                     station_lines.append(f'  Text: -16, -12, 1, "{df_display}"')
+
+                if wave_h_ft is not None:
+                    wave_map_label = f"{wave_h_ft:.1f}ft"
+                    if wave_p_sec is not None:
+                        wave_map_label += f"/{wave_p_sec}s"
+                    station_lines.append(f"  Color: {color_wave}")
+                    station_lines.append(f'  Text: 16, -12, 1, "{wave_map_label}"')
 
                 if has_gust:
                     station_lines.append(f"  Color: {color_gust}")
